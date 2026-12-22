@@ -22,3 +22,9 @@ Exemplos: `GET /api/search?q=Fernandinho`, `GET /api/sources`, `GET /api/export`
 Teste: `python -m unittest -v`.
 
 O servidor é apenas local; não há hospedagem da API remota, autenticação nem autorização multiusuário. Não exponha a API diretamente à Internet. Os dados pessoais, edições e cifras autorizadas importadas devem ficar em banco privado, não neste repositório. Não há extração do Cifra Club. Os conectores externos são experimentais; o catálogo de títulos pode conter atribuições não verificadas.
+
+## Consulta estática por artista
+- [Índice para aplicativos](api/index.json): lista de artistas, contagens e URLs dos arquivos individuais.
+- [Cliente JavaScript](api/cliente.mjs): consulta local por título, artista ou número de hino; sem dependências.
+
+O índice e os arquivos JSON podem ser consultados diretamente por aplicativos web ou móveis. Trata-se de uma interface de leitura, não de uma API hospedada para gravação. As cifras particulares devem ser armazenadas em serviço autenticado separado.
