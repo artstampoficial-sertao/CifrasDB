@@ -66,7 +66,19 @@ class DB:
                         and isinstance(r.get("year"), int) and r["year"] <= 1899
                         and all(((r.get("rights") or {}).get(k) or {}).get("license") == "PD" for k in ("text", "tune", "arrangement"))
                         and str(r.get("permission_evidence", "")).startswith("https://github.com/ChurchApps/WorshipCommonsContent/blob/main/"))
-                    if (r.get("storage_permission") != "user_confirmed" and not pd_ok) or not r.get("permission_evidence"):
+                    cc_licenses = {"CC-BY-3.0":"https://creativecommons.org/licenses/by/3.0/",
+                                   "CC-BY-4.0":"https://creativecommons.org/licenses/by/4.0/",
+                                   "CC-BY-SA-2.0":"https://creativecommons.org/licenses/by-sa/2.0/"}
+                    cc_ok = (r.get("storage_permission") == "source_declared_cc"
+                        and r.get("source") == "WorshipCommons"
+                        and r.get("content_license") in cc_licenses
+                        and r.get("license_url") == cc_licenses[r["content_license"]]
+                        and all(((r.get("rights") or {}).get(k) or {}).get("license") == r["content_license"].rsplit("-", 1)[0] for k in ("text", "tune", "arrangement"))
+                        and str(r.get("permission_evidence", "")).startswith("https://github.com/ChurchApps/WorshipCommonsContent/blob/main/")
+                        and str(r.get("source_url", "")).startswith("https://github.com/ChurchApps/WorshipCommonsContent/blob/main/")
+                        and bool((r.get("attribution") or {}).get("text"))
+                        and bool(re.search(r"\[[A-G][^\]]*\]", r["full_chord"])))
+                    if (r.get("storage_permission") != "user_confirmed" and not (pd_ok or cc_ok)) or not r.get("permission_evidence"):
                         raise ValueError("Conteúdo integral exige autorização declarada e evidência")
                     if r.get("content_type") not in ("chordpro","chord_text"):
                         raise ValueError("Formato integral inválido")

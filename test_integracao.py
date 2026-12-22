@@ -34,7 +34,7 @@ class TestIntegration(unittest.TestCase):
         self.assertEqual(s["record_count"],640)
         self.assertEqual(len(s["external_search"]),7)
         self.assertFalse(s["live_external_query"])
-        self.assertEqual(self.get("/api/export")["record_count"],5706)
+        self.assertEqual(self.get("/api/export")["record_count"],5722)
     def test_import_versions(self):
         d=self.base(); original=self.post("/api/imports",d)
         self.assertEqual(self.post("/api/imports",d)["inserted"],0)
@@ -50,7 +50,7 @@ class TestIntegration(unittest.TestCase):
         self.assertEqual(len(group["versions"]),2)
         self.assertEqual(second["record"]["parent_id"],first["id"])
         self.assertEqual(second["record"]["original_id"],original["id"])
-        self.assertEqual(self.get("/api/export")["record_count"],5709)
+        self.assertEqual(self.get("/api/export")["record_count"],5725)
     def test_catalog_link_not_original(self):
         r=self.post("/api/imports",{"kind":"reference","title":"Louvor de teste original","artist":"Autor Teste","source_url":"https://example.org/song"})
         original=self.post("/api/imports",{**self.base(),"original_id":r["id"]})
@@ -75,16 +75,16 @@ class TestIntegration(unittest.TestCase):
         with patch("cifrasdb_importador.fetch",return_value=fixture):
             r=self.get("/api/external-search?"+urlencode({"source":"cifralize","q":"Louvor","artist":"Autor Teste"}))
         self.assertEqual(r["record_count"],1);self.assertFalse(r["saved"])
-        self.assertEqual(self.db.snapshot()["record_count"],5706)
+        self.assertEqual(self.db.snapshot()["record_count"],5722)
     def test_batch_preview_and_atomic_commit(self):
         one=self.base(); two={**one,"title":"Outro louvor de teste"}
         preview=self.post("/api/import-batch",{"items":[one,two,one]})
         self.assertFalse(preview["saved"])
         self.assertEqual(preview["duplicates_in_batch"],1)
-        self.assertEqual(self.db.snapshot()["record_count"],5706)
+        self.assertEqual(self.db.snapshot()["record_count"],5722)
         with self.assertRaises(HTTPError):
             self.post("/api/import-batch",{"items":[one,{**two,"permission_confirmed":False}],"commit":True})
-        self.assertEqual(self.db.snapshot()["record_count"],5706)
+        self.assertEqual(self.db.snapshot()["record_count"],5722)
         saved=self.post("/api/import-batch",{"items":[one,two],"commit":True})
         self.assertEqual(saved["inserted"],2)
         self.assertEqual(self.post("/api/import-batch",{"items":[one,two],"commit":True})["inserted"],0)
@@ -96,5 +96,5 @@ class TestIntegration(unittest.TestCase):
         self.assertFalse(a["saved"])
         r=self.post("/api/import-chordpro",{**d,"commit":True})
         self.assertEqual(r["inserted"],2)
-        self.assertEqual(self.get("/api/export")["full_chord_count"],2)
+        self.assertEqual(self.get("/api/export")["full_chord_count"],18)
 if __name__=="__main__":unittest.main()

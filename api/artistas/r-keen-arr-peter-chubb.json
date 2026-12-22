@@ -1,0 +1,59 @@
+{
+  "schema_version": "0.5",
+  "artist": "R. Keen · arr. Peter Chubb",
+  "record_count": 1,
+  "full_chord_count": 1,
+  "records": [
+    {
+      "id": "worshipcommons:hhShOgKk_qX",
+      "title": "Foundation",
+      "artist": "R. Keen · arr. Peter Chubb",
+      "source": "WorshipCommons",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/foundation-hhShOgKk_qX/sources/lyrics.chordpro",
+      "key_reported": "G",
+      "genre": "Gospel/Religioso",
+      "language": "English",
+      "year": 2005,
+      "bpm": null,
+      "content_type": "chordpro",
+      "content_license": "CC-BY-SA-2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "storage_permission": "source_declared_cc",
+      "permission_evidence": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/foundation-hhShOgKk_qX/song.json",
+      "rights": {
+        "text": {
+          "license": "CC-BY-SA",
+          "basis": "published 2005",
+          "version": "2.0",
+          "url": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "source": "mutopia"
+        },
+        "tune": {
+          "license": "CC-BY-SA",
+          "basis": "mutopia",
+          "version": "2.0"
+        },
+        "arrangement": {
+          "license": "CC-BY-SA",
+          "basis": "mutopia",
+          "version": "2.0"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "attribution": {
+        "required": true,
+        "text": "Peter Chubb / Mutopia Project",
+        "link": "https://www.mutopiaproject.org/ftp/Traditional/Foundation/"
+      },
+      "source_blob_sha": "6db68c5110bbcf8d61c13bfedbcf080507bf7e37",
+      "license_evidence_blob_sha": "fb226be1f51310c528a93a876138020f405bceb3",
+      "full_chord": "{title: Foundation}\n{artist: R. Keen · arr. Peter Chubb}\n{key: G}\n{time: 4/4}\n\nVerse 1\nHow [G]firm a foun[C]dation, ye [G]saints of the [D]Lord,\nis [G]laid for your [C]faith in his [G]excellent [D]word!\nWhat [G]more can he [C]say than to [G]you he hath [D]said —\nto [G]you who for [C]refuge to [G]Jesus have [D]fled?\n\nVerse 2\nIn [G]every condition, [C]in [G]sickness, in [D]health;\nin [G]poverty's vale, [C]or abounding [G]in [D]wealth;\nat [G]home and abroad, [C]on the [G]land, on the [D]sea,\nas [G]thy days demand, [C]shall thy [G]strength ever [D]be.\n\nVerse 3\nFear [G]not, I am [C]with thee, [G]O be not [D]dismayed,\nfor [G]I am thy God, [C]and will still give [G]thee [D]aid;\nI'll [G]strengthen and help [C]thee, and [G]cause thee to [D]stand,\nupheld [G]by my [C]righteous, [G]omnipotent [D]hand.\n\nVerse 4\nWhen [G]through the deep [C]waters I [G]call thee to [D]go,\nthe [G]rivers of woe [C]shall not [G]thee [D]overflow;\nfor [G]I will be [C]with thee, [G]thy troubles to [D]bless,\nand [G]sanctify to [C]thee thy [G]deepest [D]distress.\n\nVerse 5\nWhen [G]through fiery [C]trials thy [G]pathways shall [D]lie,\nmy [G]grace, all sufficient, [C]shall be [G]thy [D]supply;\nthe [G]flame shall [C]not hurt thee; [G]I only [D]design\nthy [G]dross to consume, [C]and thy [G]gold to [D]refine.\n",
+      "inline_chord_count": 80,
+      "availability": "offline_full",
+      "verification": "source_license_and_chordpro_checked",
+      "modifications": "none",
+      "updated_at": "2026-12-22"
+    }
+  ]
+}

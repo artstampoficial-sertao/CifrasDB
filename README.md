@@ -2,7 +2,7 @@
 Banco de dados independente de cifras gospel, com integração via API, múltiplas fontes e versionamento de cifras.
 
 ## V0.5 — edição pública
-**5.706 registros de catálogo, 0 cifras integrais publicadas.** Inclui Harpa Cristã (640 entradas numeradas), Cantor Cristão (581), artistas, ministérios e corinhos. Os registros são referências, não cifras verificadas nem necessariamente composições únicas.
+**5.722 registros: 16 cifras completas licenciadas e 5.706 referências.** Inclui Harpa Cristã (640 entradas numeradas), Cantor Cristão (581), artistas, ministérios e corinhos. Os registros são referências, não cifras verificadas nem necessariamente composições únicas.
 
 - [Catálogo JSON](catalogo_inicial.json): metadados UTF-8, IDs estáveis e referências de origem.
 - [Fontes registradas](fontes.json): catálogo de fontes, modos de busca e restrições.
@@ -37,4 +37,7 @@ O índice e os arquivos JSON podem ser consultados diretamente por aplicativos w
 - [Atualizações](api/atualizacoes.json).
 
 ## Compatibilidade com aplicativos (índice 1.1)
-`api/index.json` agora contém `records` com todos os 5.706 registros, além de `artists`. `api/manifest.json` mantém somente o índice leve. As referências não contêm cifra integral: `full_chord` é nulo, e o aplicativo deve mostrar título, artista e `source_url`, não descartar esses itens. Para testar renderização de ChordPro separadamente, use `api/teste_renderizacao.json` (um exemplo artificial, fora do acervo). A API de gravação continua local.
+`api/index.json` agora contém `records` com todos os 5.722 registros, além de `artists`. `api/manifest.json` mantém somente o índice leve. As referências restantes não contêm cifra integral: `full_chord` é nulo, e o aplicativo deve mostrar título, artista e `source_url`, não descartar esses itens. Para testar renderização de ChordPro separadamente, use `api/teste_renderizacao.json` (um exemplo artificial, fora do acervo). A API de gravação continua local.
+
+## V0.6.0 — primeiro lote integral licenciado
+[16 cifras completas em ChordPro](api/cifras_completas.json), em inglês, da WorshipCommons: 15 CC BY e 1 CC BY-SA. As cifras contêm texto e acordes, sem alterações no arquivo de origem. Cada entrada inclui os créditos, licença, evidência e SHA do arquivo. Exiba créditos e link da licença na aplicação; preserve a licença ShareAlike nas adaptações da obra CC BY-SA. Não inclui ainda cifras completas em português. O índice original agora também contém as cifras.

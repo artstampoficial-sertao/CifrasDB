@@ -20,3 +20,8 @@ export async function searchSongs(query="",artist="",fetcher=fetch) {
   const terms=norm(query).split(/\s+/).filter(Boolean);
   return data.filter(r=>terms.every(t=>norm([r.title,r.artist,r.hymn_number,r.genre].join(" ")).includes(t)));
 }
+
+export async function loadFullChords(fetcher=fetch) {
+  const index=await loadIndex(fetcher);
+  return (await json(index.full_chords_url,fetcher)).records.filter(r=>r.availability==='offline_full' && typeof r.full_chord==='string' && r.full_chord.trim());
+}

@@ -1,6 +1,6 @@
 # CifrasDB 0.5 — integração de aplicações e versões pessoais
 
-Esta edição pública mantém os 5.706 registros apenas como referências e metadados. As 11 cifras completas da edição privada não são publicadas.
+A edição 0.6.0 tem 5.706 referências e 16 cifras completas licenciadas (em inglês). As 11 cifras da edição privada anterior continuam não publicadas.
 
 ## Inicialização (Python 3, sem dependências externas)
 ```sh
@@ -67,4 +67,7 @@ A importação ChordPro lê cada diretiva {title: ...} ou {t: ...}; aceita {arti
 Essas rotas são locais, não expostas pelo GitHub Raw. Nunca coloque as cifras pessoais em repositório público. O SongSelect foi cadastrado como fonte licenciada para consulta e exportação permitida pelo contrato aplicável; não foi integrada sua API.
 
 ## Correção de compatibilidade: index.json 1.1
-A aplicação que esperava `records` diretamente em `api/index.json` agora recebe todos os 5.706 títulos. Para listagem, não filtre por `full_chord`; mostre referências com `source_url` e, se disponível, `embed_url`. O arquivo `api/manifest.json` serve a clientes que preferem baixar por artista. O endpoint `api/teste_renderizacao.json` contém uma cifra original fictícia de teste, não faz parte do catálogo. A aplicação real precisa validar seu esquema e importar cifras completas apenas com autorização.
+A aplicação que esperava `records` diretamente em `api/index.json` agora recebe todos os 5.722 registros. Para listagem, não filtre por `full_chord`; mostre referências com `source_url` e, se disponível, `embed_url`. O arquivo `api/manifest.json` serve a clientes que preferem baixar por artista. O endpoint `api/teste_renderizacao.json` contém uma cifra original fictícia de teste, não faz parte do catálogo. A aplicação real precisa validar seu esquema e importar cifras completas apenas com autorização.
+
+## Cifras integrais 0.6.0
+Use `api/cifras_completas.json` (objeto com `records`) para a coleção pronta, ou o índice geral. `full_chord` é uma string ChordPro; `availability=offline_full` indica download integral. Exiba `attribution.text`, `attribution.link`, `license_url` e `source_url`; não imponha restrições incompatíveis com a licença. Adaptações de CC BY-SA exigem licença compatível. Não há cifras completas brasileiras nesta entrega.

@@ -1,0 +1,61 @@
+{
+  "schema_version": "0.5",
+  "artist": "Keith T Hopkins",
+  "record_count": 1,
+  "full_chord_count": 1,
+  "records": [
+    {
+      "id": "worshipcommons:A-wDXmIW9VI",
+      "title": "Here I Am",
+      "artist": "Keith T Hopkins",
+      "source": "WorshipCommons",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/here-i-am-A-wDXmIW9VI/sources/lyrics.chordpro",
+      "key_reported": "Eb",
+      "genre": "Gospel/Religioso",
+      "language": "English",
+      "year": 2002,
+      "bpm": 64,
+      "content_type": "chordpro",
+      "content_license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "storage_permission": "source_declared_cc",
+      "permission_evidence": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/here-i-am-A-wDXmIW9VI/song.json",
+      "rights": {
+        "text": {
+          "license": "CC-BY",
+          "holder": "Keith T Hopkins"
+        },
+        "translation": null,
+        "tune": {
+          "license": "CC-BY",
+          "holder": "Keith T Hopkins"
+        },
+        "arrangement": {
+          "license": "CC-BY",
+          "holder": "Keith T Hopkins"
+        },
+        "recording": {
+          "license": "CC-BY",
+          "holder": "Keith T Hopkins"
+        },
+        "artwork": {
+          "license": "CC-BY",
+          "holder": "Keith T Hopkins"
+        }
+      },
+      "attribution": {
+        "required": true,
+        "text": "Keith T Hopkins",
+        "link": "https://worshipcommons.org/songs/A-wDXmIW9VI"
+      },
+      "source_blob_sha": "079ceaa9cbb5e77a88490d0793f56ae5e941784f",
+      "license_evidence_blob_sha": "18c961780ce9f142bcbe5a1db91ff493d72597d0",
+      "full_chord": "{title: Here I Am}\n{artist: Keith T Hopkins}\n{key: Eb}\n{time: 4/4}\n{tempo: 64}\n\nVerse 1\n[Eb]Lord, I [Bb]come and [Cm7]worship at Your [Ab2]feet;\n[Eb]I pour my [Bb]heart out to [Ab2]You.\n[Eb]Here I [Bb]am,  may [Cm7]all of me de-[Ab2]crease,\n[Eb]Fill me with [Bb]all of  [Ab2]You.\n\nPre-Chorus\n[Fm7]Take my [Ab]heart in Your [Bbsus4]hands  [Bb]\n[Fm7]Take my [Ab]life here I [Bbsus4]am \n\nChorus\nHere I [Eb]am,   [Bb]  [Eb]show me where to [Ab2]go.\nHere I [Eb]am,   [Bb]  [Eb]show me what to [Ab2]do.\nHere I [Eb]am,   [Bb]  [G7]take me by my [Cm]heart;\nOh, [Fm7]Lord, [Ab]take [Bbsus4]me,\n[Bb]Here I [Eb]am. [Bb] [Cm] [Ab2]\n\nVerse 2\n[Eb]Lord, Your [Bb]voice is [Cm]music to my [Ab2]soul,\n[Eb]My heart [Bb]hungers for [Ab2]You.\n[Eb]Here I [Bb]am and [Cm]I want You to [Ab2]know\n[Eb]I need [Bb]more of [Ab2]You.\n\nPre-Chorus\n[Fm7]Take my [Ab]heart in Your [Bbsus4]hands  [Bb]\n[Fm7]Take my [Ab]life here I [Bbsus4]am \n\nChorus 2\nHere I [Eb]am,   [Bb]  [Eb]show me where to [Ab2]go.\nHere I [Eb]am,   [Bb]  [Eb]show me what to [Ab2]do.\nHere I [Eb]am,   [Bb]  [G7]take me by my [Cm]heart;\nOh, [Fm7]Lord, take [Bb]me,\nOh, [Fm7]Lord, take [Bb]me,\n\nChorus Instrumental\n[Eb] [Bb] [Eb] [Ab2] \n[Eb] [Bb] [Eb] [Ab2]\n[Eb] [Bb] [G7] [Cm]\n[Fm7] [Fm7] [Bbsus4] [Bb]\n\nChorus 2\nHere I [Eb]am,   [Bb]  [Eb]show me where to [Ab2]go.\nHere I [Eb]am,   [Bb]  [Eb]show me what to [Ab2]do.\nHere I [Eb]am,   [Bb]  [G7]take me by my [Cm]heart;\nOh, [Fm7]Lord, take [Bb]me,\nOh, [Fm7]Lord, take [Bb]me\n\nOutro\n[Eb] [Bb] [Cm] oh, [Ab]Lord, take [Fm7]me [Bb]\nHere I [Eb]am. [Ab]  [Eb]\n",
+      "inline_chord_count": 119,
+      "availability": "offline_full",
+      "verification": "source_license_and_chordpro_checked",
+      "modifications": "none",
+      "updated_at": "2026-12-22"
+    }
+  ]
+}

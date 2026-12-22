@@ -1,0 +1,59 @@
+{
+  "schema_version": "0.5",
+  "artist": "C. Michael Pilato, Charles Wesley",
+  "record_count": 1,
+  "full_chord_count": 1,
+  "records": [
+    {
+      "id": "worshipcommons:peqrgkxsXBi",
+      "title": "For a Thousand Tongues",
+      "artist": "C. Michael Pilato, Charles Wesley",
+      "source": "WorshipCommons",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/for-a-thousand-tongues-peqrgkxsXBi/sources/lyrics.chordpro",
+      "key_reported": "Bb",
+      "genre": "Gospel/Religioso",
+      "language": "English",
+      "year": 2020,
+      "bpm": 74,
+      "content_type": "chordpro",
+      "content_license": "CC-BY-3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "storage_permission": "source_declared_cc",
+      "permission_evidence": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/for-a-thousand-tongues-peqrgkxsXBi/song.json",
+      "rights": {
+        "text": {
+          "license": "CC-BY",
+          "basis": "published 2020",
+          "version": "3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "cmpilato"
+        },
+        "tune": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "arrangement": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "attribution": {
+        "required": true,
+        "text": "C. Michael Pilato, Charles Wesley",
+        "link": "https://github.com/cmpilato/worship-music/tree/main/For_a_Thousand_Tongues"
+      },
+      "source_blob_sha": "be3719203b0560b44c97ea1a567f35dd5221edd4",
+      "license_evidence_blob_sha": "8858ecd9e947efce1a645220c5883f2e62bb97cc",
+      "full_chord": "{title: For a Thousand Tongues}\n{artist: C. Michael Pilato, Charles Wesley}\n{key: Bb}\n{time: 6/8}\n{tempo: 74}\n\nVerse 1\nAll-gracious Master, [Cm]glorious God,\n[Gm]Give me the words to proclaim.\n[Bm]Spread through the whole earth &mdash; [Cm]here and abroad &mdash;\nThe [Gm]honor of Your holy [F]name.\n[Em]Father, You give me the [Bm]choice,\nBut [Em]Your grace compels me to [Bm]lift up my [F/A]voice.\n[Gm7]If I was mute, [Em]I'd still make [Bm]joyful noise [F]to the King.\n[Em]Oh, [Cm7]for a thousand [F]tongues to sing!\n\nVerse 2\nJesus, your name calms the deepest of fears.\nYou bid every sorrow to cease.\nYour mercy is music in this sinner's ears&mdash;\nYour love is the source of my peace.\nSavior, You knew all along\nThat you'd trade perfection for all I'd do wrong.\nLord, may my life make a beautiful song [Em]to the King.\nOh, for a thousand tongues to sing!\n\nVerse 3\nOh, for a thousand tongues to [F]sing [Em]my great Redeemer's praise!\nSing [Bm]of the glories of my King; the triumph of His [F]grace!\n\nVerse 4\n[Bm]Jesus you've broken the [Cm]power of sin.\nYour [Gm]blood sets the prisoners [Em]free.\n[Bm]Dying you saved us, then [Cm]rising again\nAccomplished [Gm]supreme victory!\n\nVerse 5\n[F]Oh, for a thousand [Em]tongues to sing our [Bm]great Redeemer's [F]praise!\nSing of the glories [Em]of our King; the [Bm]triumph of His [F]grace!\nYour church in heaven and [Em]earth below, this [Bm]sacrifice we [F]bring!\n\nVerse 6\nOh, for a thousand tongues to [Emmaj7]sing.\nOh, for a thousand [F]tongues to [Emmaj7]sing.\nOh, for a thousand [F]tongues to [Em]sing.\n\nVerse 7\nSpirit of God, fill this [Bm]place.\n[Em]Write on our hearts songs of [Bm]mercy and [F/A]grace.\n[Gm7]Oh, God, we're desperate [Em]to give every [Bm]praise [F]to the King.\n[Em]Oh, [Gm]for a thousand [F]tongues to sing!\n[Em]Oh, [Gm]for a thousand [F]tongues to sing!\n[Cm7]Oh, [Gm]for a thousand [F]tongues to sing!\n",
+      "inline_chord_count": 62,
+      "availability": "offline_full",
+      "verification": "source_license_and_chordpro_checked",
+      "modifications": "none",
+      "updated_at": "2026-12-22"
+    }
+  ]
+}

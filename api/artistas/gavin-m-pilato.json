@@ -1,0 +1,59 @@
+{
+  "schema_version": "0.5",
+  "artist": "Gavin M. Pilato",
+  "record_count": 1,
+  "full_chord_count": 1,
+  "records": [
+    {
+      "id": "worshipcommons:Bxj8aFRItg9",
+      "title": "At Your Feet",
+      "artist": "Gavin M. Pilato",
+      "source": "WorshipCommons",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/at-your-feet-Bxj8aFRItg9/sources/lyrics.chordpro",
+      "key_reported": "G",
+      "genre": "Gospel/Religioso",
+      "language": "English",
+      "year": 2019,
+      "bpm": 80,
+      "content_type": "chordpro",
+      "content_license": "CC-BY-3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "storage_permission": "source_declared_cc",
+      "permission_evidence": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/at-your-feet-Bxj8aFRItg9/song.json",
+      "rights": {
+        "text": {
+          "license": "CC-BY",
+          "basis": "published 2019",
+          "version": "3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "cmpilato"
+        },
+        "tune": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "arrangement": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "attribution": {
+        "required": true,
+        "text": "Gavin M. Pilato",
+        "link": "https://github.com/cmpilato/worship-music/tree/main/At_Your_Feet"
+      },
+      "source_blob_sha": "a8318760cb7625b608f1752f94649a6bcc182998",
+      "license_evidence_blob_sha": "cbd807179a22c5d9ad83666921ae1a4930693e53",
+      "full_chord": "{title: At Your Feet}\n{artist: Gavin M. Pilato}\n{key: G}\n{time: 6/8}\n{tempo: 80}\n\nVerse 1\n[C]Let the [G]rocks cry [C]out.  Let the [G]people [C]shout,\nFor the [Em]King has [D]come [Dsus]to [G]claim His [C]throne.\nFor the [G]Son who [C]lives is the [G]one who [C]gives\nHis [Em]life to [D]save [Dsus]my [G]wretched [C]soul.\nHallelujah, [G]Lord of all!\n\nVerse 2\nAt your [D]feet we [C]bow.\n[G]On our [D]knees we fall [C]down.\n\nVerse 3\nLet Your [G]praises [C]ring, ever [G]echoing,\n[C]For Your [Em7]blood has [D]bought [Dsus]me [G]liberty.\n[C]Let Your [G]church proclaim [C]Your eternal name\nFor the [Em7]Son of [D]God [Dsus]has [G]overcome the grave.\n\nVerse 4\nAt your [D]feet we [C]bow.\n[G]On our [D]knees we fall [C]down.\n[G]At your [D]feet we [C]bow.\n[G]On our [D]knees we fall [C]down.\n\nVerse 5\n[Em7]You [D/F#]are the [G]love that gives everything.\n[Em7]You [D/F#]are the [G]author of history.\n[Em7]You [D/F#]are the [G]refuge [Am]that I [D]need.\n[Em]You [D/F#]are the [G]righteous and [C]worthy.\n[Em]You [D/F#]are the [G]steadfast before [C]me.\n[Em]All [D/F#]hail the [G]name above [Am]all [D]names!\n",
+      "inline_chord_count": 75,
+      "availability": "offline_full",
+      "verification": "source_license_and_chordpro_checked",
+      "modifications": "none",
+      "updated_at": "2026-12-22"
+    }
+  ]
+}

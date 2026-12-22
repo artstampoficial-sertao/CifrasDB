@@ -11,12 +11,12 @@ class TestBank(unittest.TestCase):
         self.tmp.cleanup()
     def test_seed_and_dedup(self):
         load_seed(self.db);load_seed(self.db)
-        self.assertEqual(self.db.snapshot()["record_count"],5706)
-        self.assertEqual(self.db.snapshot()["full_chord_count"],0)
+        self.assertEqual(self.db.snapshot()["record_count"],5722)
+        self.assertEqual(self.db.snapshot()["full_chord_count"],16)
         self.assertEqual(self.db.snapshot(artist="Fernandinho")["record_count"],136)
         self.assertEqual(self.db.snapshot(artist="Aline Barros")["record_count"],161)
         self.assertEqual(self.db.snapshot(artist="Cassiane")["record_count"],140)
-        self.assertEqual(self.db.snapshot(genre="Gospel")["record_count"],5706)
+        self.assertEqual(self.db.snapshot(genre="Gospel")["record_count"],5722)
     def test_url(self):
         r=reference("Exemplo","Autor","https://example.org/music")
         self.assertEqual(self.db.add([r])["inserted"],1)

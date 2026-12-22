@@ -1,0 +1,59 @@
+{
+  "schema_version": "0.5",
+  "artist": "The Psalmist, C. Michael Pilato",
+  "record_count": 1,
+  "full_chord_count": 1,
+  "records": [
+    {
+      "id": "worshipcommons:h_cry3KpGSG",
+      "title": "I Will Sing To You",
+      "artist": "The Psalmist, C. Michael Pilato",
+      "source": "WorshipCommons",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/i-will-sing-to-you-h_cry3KpGSG/sources/lyrics.chordpro",
+      "key_reported": "Bb",
+      "genre": "Gospel/Religioso",
+      "language": "English",
+      "year": 2013,
+      "bpm": 84,
+      "content_type": "chordpro",
+      "content_license": "CC-BY-3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "storage_permission": "source_declared_cc",
+      "permission_evidence": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/i-will-sing-to-you-h_cry3KpGSG/song.json",
+      "rights": {
+        "text": {
+          "license": "CC-BY",
+          "basis": "published 2013",
+          "version": "3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "cmpilato"
+        },
+        "tune": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "arrangement": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "attribution": {
+        "required": true,
+        "text": "The Psalmist, C. Michael Pilato",
+        "link": "https://github.com/cmpilato/worship-music/tree/main/I_Will_Sing_to_You"
+      },
+      "source_blob_sha": "760ca1510a66beadd4bb394982e3e10e95886576",
+      "license_evidence_blob_sha": "3415539a4fa7dd163693b73887cef11ca720ee3d",
+      "full_chord": "{title: I Will Sing To You}\n{artist: The Psalmist, C. Michael Pilato}\n{key: Bb}\n{time: 4/4}\n{tempo: 84}\n\nVerse 1\n[Gm]My heart is [Emmaj7]sure, O God.\n[Gm]I am secure, [Emmaj7]O God.\n[Bm]With everything my soul will sing [F]to You.\n[Gm]I will awaken [Emmaj7]the dawn.\n\nChorus\n[Em]Great are you, Lord; [Bm]higher than heavens.\n[Fsus]Your faithfulness [Em]fills the skies.\nBe exalted, O Lord, above [Bm]all the heavens\n[Fsus]And let Your glory rise!\n\nVerse 2\n[Gm]You are a [Emmaj7]given, O God.\n[Gm]You will deliver, [Emmaj7]O God.\n[Bm]Salvation You bring, so my soul will sing [F]to You.\n[Gm]I will awaken [Emmaj7]the dawn.\n\nChorus\n[Em]Great are you, Lord; [Bm]higher than heavens.\n[Fsus]Your faithfulness [Em]fills the skies.\nBe exalted, O Lord, above [Bm]all the heavens\n[Fsus]And let Your glory rise!\n\nVerse 3\n[Em]I [F/Em]will [Bm]sing to You.\n[F]I will [Gm7]sing to You.\n[Em]I [F/Em]will [Bm]praise You, O God, before [F]the world!\n",
+      "inline_chord_count": 37,
+      "availability": "offline_full",
+      "verification": "source_license_and_chordpro_checked",
+      "modifications": "none",
+      "updated_at": "2026-12-22"
+    }
+  ]
+}

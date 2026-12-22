@@ -1,11 +1,11 @@
 {
   "schema_version": "0.5",
   "interface_version": "1.1",
-  "publication_scope": "public_metadata_only",
+  "publication_scope": "public_metadata_and_licensed_chords",
   "read_only": true,
-  "record_count": 5706,
-  "artist_count": 98,
-  "full_chord_count": 0,
+  "record_count": 5722,
+  "artist_count": 104,
+  "full_chord_count": 16,
   "catalog_url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/catalogo_inicial.json",
   "sources_url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/fontes.json",
   "artists": [
@@ -128,6 +128,22 @@
       "full_chord_count": 0,
       "path": "api/artistas/bruna-karla.json",
       "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/bruna-karla.json"
+    },
+    {
+      "artist": "C. Michael Pilato",
+      "slug": "c-michael-pilato",
+      "path": "api/artistas/c-michael-pilato.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/c-michael-pilato.json",
+      "record_count": 11,
+      "full_chord_count": 11
+    },
+    {
+      "artist": "C. Michael Pilato, Charles Wesley",
+      "slug": "c-michael-pilato-charles-wesley",
+      "path": "api/artistas/c-michael-pilato-charles-wesley.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/c-michael-pilato-charles-wesley.json",
+      "record_count": 1,
+      "full_chord_count": 1
     },
     {
       "artist": "Cantor Cristão",
@@ -306,6 +322,14 @@
       "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/gabriela-rocha.json"
     },
     {
+      "artist": "Gavin M. Pilato",
+      "slug": "gavin-m-pilato",
+      "path": "api/artistas/gavin-m-pilato.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/gavin-m-pilato.json",
+      "record_count": 1,
+      "full_chord_count": 1
+    },
+    {
       "artist": "Harpa Cristã",
       "slug": "harpa-crista",
       "record_count": 640,
@@ -456,6 +480,14 @@
       "full_chord_count": 0,
       "path": "api/artistas/julia-w-howe.json",
       "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/julia-w-howe.json"
+    },
+    {
+      "artist": "Keith T Hopkins",
+      "slug": "keith-t-hopkins",
+      "path": "api/artistas/keith-t-hopkins.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/keith-t-hopkins.json",
+      "record_count": 1,
+      "full_chord_count": 1
     },
     {
       "artist": "Kemuel",
@@ -618,6 +650,14 @@
       "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/quatro-por-um.json"
     },
     {
+      "artist": "R. Keen · arr. Peter Chubb",
+      "slug": "r-keen-arr-peter-chubb",
+      "path": "api/artistas/r-keen-arr-peter-chubb.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/r-keen-arr-peter-chubb.json",
+      "record_count": 1,
+      "full_chord_count": 1
+    },
+    {
       "artist": "Reginald Heber",
       "slug": "reginald-heber",
       "record_count": 1,
@@ -714,6 +754,14 @@
       "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/shirley-carvalhaes.json"
     },
     {
+      "artist": "The Psalmist, C. Michael Pilato",
+      "slug": "the-psalmist-c-michael-pilato",
+      "path": "api/artistas/the-psalmist-c-michael-pilato.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/the-psalmist-c-michael-pilato.json",
+      "record_count": 1,
+      "full_chord_count": 1
+    },
+    {
       "artist": "Theo Rubia",
       "slug": "theo-rubia",
       "record_count": 2,
@@ -794,15 +842,17 @@
       "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/william-williams.json"
     }
   ],
-  "notes": "Manifesto leve. Use catalog_url ou api/artistas/<slug>.json para carregar registros. O índice compatível api/index.json também inclui records.",
-  "catalog_revision": "0.5.1",
+  "notes": "Cifras completas autorizadas em full_chord (ChordPro); referências têm full_chord=null. Exiba créditos, licença e origem em cada cifra. Links externos não são cifras armazenadas.",
+  "catalog_revision": "0.6.0",
   "availability_counts": {
     "catalog_listing": 4315,
     "song_reference": 43,
     "song_link": 127,
+    "offline_full": 16,
     "hymn_index": 1221
   },
   "sources_count": 7,
   "import_review_url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/pendencias.json",
-  "last_update": "2026-12-22"
+  "last_update": "2026-12-22",
+  "full_chords_url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/cifras_completas.json"
 }
