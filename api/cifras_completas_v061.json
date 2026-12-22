@@ -1,0 +1,1281 @@
+{
+  "schema_version": "0.5",
+  "catalog_revision": "0.6.1",
+  "record_count": 27,
+  "full_chord_count": 27,
+  "records": [
+    {
+      "id": "worshipcommons:Bxj8aFRItg9",
+      "title": "At Your Feet",
+      "artist": "Gavin M. Pilato",
+      "source": "WorshipCommons",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/at-your-feet-Bxj8aFRItg9/sources/lyrics.chordpro",
+      "key_reported": "G",
+      "genre": "Gospel/Religioso",
+      "language": "English",
+      "year": 2019,
+      "bpm": 80,
+      "content_type": "chordpro",
+      "content_license": "CC-BY-3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "storage_permission": "source_declared_cc",
+      "permission_evidence": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/at-your-feet-Bxj8aFRItg9/song.json",
+      "rights": {
+        "text": {
+          "license": "CC-BY",
+          "basis": "published 2019",
+          "version": "3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "cmpilato"
+        },
+        "tune": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "arrangement": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "attribution": {
+        "required": true,
+        "text": "Gavin M. Pilato",
+        "link": "https://github.com/cmpilato/worship-music/tree/main/At_Your_Feet"
+      },
+      "source_blob_sha": "a8318760cb7625b608f1752f94649a6bcc182998",
+      "license_evidence_blob_sha": "cbd807179a22c5d9ad83666921ae1a4930693e53",
+      "full_chord": "{title: At Your Feet}\n{artist: Gavin M. Pilato}\n{key: G}\n{time: 6/8}\n{tempo: 80}\n\nVerse 1\n[C]Let the [G]rocks cry [C]out.  Let the [G]people [C]shout,\nFor the [Em]King has [D]come [Dsus]to [G]claim His [C]throne.\nFor the [G]Son who [C]lives is the [G]one who [C]gives\nHis [Em]life to [D]save [Dsus]my [G]wretched [C]soul.\nHallelujah, [G]Lord of all!\n\nVerse 2\nAt your [D]feet we [C]bow.\n[G]On our [D]knees we fall [C]down.\n\nVerse 3\nLet Your [G]praises [C]ring, ever [G]echoing,\n[C]For Your [Em7]blood has [D]bought [Dsus]me [G]liberty.\n[C]Let Your [G]church proclaim [C]Your eternal name\nFor the [Em7]Son of [D]God [Dsus]has [G]overcome the grave.\n\nVerse 4\nAt your [D]feet we [C]bow.\n[G]On our [D]knees we fall [C]down.\n[G]At your [D]feet we [C]bow.\n[G]On our [D]knees we fall [C]down.\n\nVerse 5\n[Em7]You [D/F#]are the [G]love that gives everything.\n[Em7]You [D/F#]are the [G]author of history.\n[Em7]You [D/F#]are the [G]refuge [Am]that I [D]need.\n[Em]You [D/F#]are the [G]righteous and [C]worthy.\n[Em]You [D/F#]are the [G]steadfast before [C]me.\n[Em]All [D/F#]hail the [G]name above [Am]all [D]names!\n",
+      "inline_chord_count": 75,
+      "availability": "offline_full",
+      "verification": "source_license_and_chordpro_checked",
+      "modifications": "none",
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "worshipcommons:peqrgkxsXBi",
+      "title": "For a Thousand Tongues",
+      "artist": "C. Michael Pilato, Charles Wesley",
+      "source": "WorshipCommons",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/for-a-thousand-tongues-peqrgkxsXBi/sources/lyrics.chordpro",
+      "key_reported": "Bb",
+      "genre": "Gospel/Religioso",
+      "language": "English",
+      "year": 2020,
+      "bpm": 74,
+      "content_type": "chordpro",
+      "content_license": "CC-BY-3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "storage_permission": "source_declared_cc",
+      "permission_evidence": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/for-a-thousand-tongues-peqrgkxsXBi/song.json",
+      "rights": {
+        "text": {
+          "license": "CC-BY",
+          "basis": "published 2020",
+          "version": "3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "cmpilato"
+        },
+        "tune": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "arrangement": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "attribution": {
+        "required": true,
+        "text": "C. Michael Pilato, Charles Wesley",
+        "link": "https://github.com/cmpilato/worship-music/tree/main/For_a_Thousand_Tongues"
+      },
+      "source_blob_sha": "be3719203b0560b44c97ea1a567f35dd5221edd4",
+      "license_evidence_blob_sha": "8858ecd9e947efce1a645220c5883f2e62bb97cc",
+      "full_chord": "{title: For a Thousand Tongues}\n{artist: C. Michael Pilato, Charles Wesley}\n{key: Bb}\n{time: 6/8}\n{tempo: 74}\n\nVerse 1\nAll-gracious Master, [Cm]glorious God,\n[Gm]Give me the words to proclaim.\n[Bm]Spread through the whole earth &mdash; [Cm]here and abroad &mdash;\nThe [Gm]honor of Your holy [F]name.\n[Em]Father, You give me the [Bm]choice,\nBut [Em]Your grace compels me to [Bm]lift up my [F/A]voice.\n[Gm7]If I was mute, [Em]I'd still make [Bm]joyful noise [F]to the King.\n[Em]Oh, [Cm7]for a thousand [F]tongues to sing!\n\nVerse 2\nJesus, your name calms the deepest of fears.\nYou bid every sorrow to cease.\nYour mercy is music in this sinner's ears&mdash;\nYour love is the source of my peace.\nSavior, You knew all along\nThat you'd trade perfection for all I'd do wrong.\nLord, may my life make a beautiful song [Em]to the King.\nOh, for a thousand tongues to sing!\n\nVerse 3\nOh, for a thousand tongues to [F]sing [Em]my great Redeemer's praise!\nSing [Bm]of the glories of my King; the triumph of His [F]grace!\n\nVerse 4\n[Bm]Jesus you've broken the [Cm]power of sin.\nYour [Gm]blood sets the prisoners [Em]free.\n[Bm]Dying you saved us, then [Cm]rising again\nAccomplished [Gm]supreme victory!\n\nVerse 5\n[F]Oh, for a thousand [Em]tongues to sing our [Bm]great Redeemer's [F]praise!\nSing of the glories [Em]of our King; the [Bm]triumph of His [F]grace!\nYour church in heaven and [Em]earth below, this [Bm]sacrifice we [F]bring!\n\nVerse 6\nOh, for a thousand tongues to [Emmaj7]sing.\nOh, for a thousand [F]tongues to [Emmaj7]sing.\nOh, for a thousand [F]tongues to [Em]sing.\n\nVerse 7\nSpirit of God, fill this [Bm]place.\n[Em]Write on our hearts songs of [Bm]mercy and [F/A]grace.\n[Gm7]Oh, God, we're desperate [Em]to give every [Bm]praise [F]to the King.\n[Em]Oh, [Gm]for a thousand [F]tongues to sing!\n[Em]Oh, [Gm]for a thousand [F]tongues to sing!\n[Cm7]Oh, [Gm]for a thousand [F]tongues to sing!\n",
+      "inline_chord_count": 62,
+      "availability": "offline_full",
+      "verification": "source_license_and_chordpro_checked",
+      "modifications": "none",
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "worshipcommons:hhShOgKk_qX",
+      "title": "Foundation",
+      "artist": "R. Keen · arr. Peter Chubb",
+      "source": "WorshipCommons",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/foundation-hhShOgKk_qX/sources/lyrics.chordpro",
+      "key_reported": "G",
+      "genre": "Gospel/Religioso",
+      "language": "English",
+      "year": 2005,
+      "bpm": null,
+      "content_type": "chordpro",
+      "content_license": "CC-BY-SA-2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "storage_permission": "source_declared_cc",
+      "permission_evidence": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/foundation-hhShOgKk_qX/song.json",
+      "rights": {
+        "text": {
+          "license": "CC-BY-SA",
+          "basis": "published 2005",
+          "version": "2.0",
+          "url": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "source": "mutopia"
+        },
+        "tune": {
+          "license": "CC-BY-SA",
+          "basis": "mutopia",
+          "version": "2.0"
+        },
+        "arrangement": {
+          "license": "CC-BY-SA",
+          "basis": "mutopia",
+          "version": "2.0"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "attribution": {
+        "required": true,
+        "text": "Peter Chubb / Mutopia Project",
+        "link": "https://www.mutopiaproject.org/ftp/Traditional/Foundation/"
+      },
+      "source_blob_sha": "6db68c5110bbcf8d61c13bfedbcf080507bf7e37",
+      "license_evidence_blob_sha": "fb226be1f51310c528a93a876138020f405bceb3",
+      "full_chord": "{title: Foundation}\n{artist: R. Keen · arr. Peter Chubb}\n{key: G}\n{time: 4/4}\n\nVerse 1\nHow [G]firm a foun[C]dation, ye [G]saints of the [D]Lord,\nis [G]laid for your [C]faith in his [G]excellent [D]word!\nWhat [G]more can he [C]say than to [G]you he hath [D]said —\nto [G]you who for [C]refuge to [G]Jesus have [D]fled?\n\nVerse 2\nIn [G]every condition, [C]in [G]sickness, in [D]health;\nin [G]poverty's vale, [C]or abounding [G]in [D]wealth;\nat [G]home and abroad, [C]on the [G]land, on the [D]sea,\nas [G]thy days demand, [C]shall thy [G]strength ever [D]be.\n\nVerse 3\nFear [G]not, I am [C]with thee, [G]O be not [D]dismayed,\nfor [G]I am thy God, [C]and will still give [G]thee [D]aid;\nI'll [G]strengthen and help [C]thee, and [G]cause thee to [D]stand,\nupheld [G]by my [C]righteous, [G]omnipotent [D]hand.\n\nVerse 4\nWhen [G]through the deep [C]waters I [G]call thee to [D]go,\nthe [G]rivers of woe [C]shall not [G]thee [D]overflow;\nfor [G]I will be [C]with thee, [G]thy troubles to [D]bless,\nand [G]sanctify to [C]thee thy [G]deepest [D]distress.\n\nVerse 5\nWhen [G]through fiery [C]trials thy [G]pathways shall [D]lie,\nmy [G]grace, all sufficient, [C]shall be [G]thy [D]supply;\nthe [G]flame shall [C]not hurt thee; [G]I only [D]design\nthy [G]dross to consume, [C]and thy [G]gold to [D]refine.\n",
+      "inline_chord_count": 80,
+      "availability": "offline_full",
+      "verification": "source_license_and_chordpro_checked",
+      "modifications": "none",
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "worshipcommons:TjIz11q42mR",
+      "title": "Gracious and Holy",
+      "artist": "C. Michael Pilato",
+      "source": "WorshipCommons",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/gracious-and-holy-TjIz11q42mR/sources/lyrics.chordpro",
+      "key_reported": "Bb",
+      "genre": "Gospel/Religioso",
+      "language": "English",
+      "year": 2021,
+      "bpm": 90,
+      "content_type": "chordpro",
+      "content_license": "CC-BY-3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "storage_permission": "source_declared_cc",
+      "permission_evidence": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/gracious-and-holy-TjIz11q42mR/song.json",
+      "rights": {
+        "text": {
+          "license": "CC-BY",
+          "basis": "published 2021",
+          "version": "3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "cmpilato"
+        },
+        "tune": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "arrangement": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "attribution": {
+        "required": true,
+        "text": "C. Michael Pilato",
+        "link": "https://github.com/cmpilato/worship-music/tree/main/Gracious_and_Holy"
+      },
+      "source_blob_sha": "7c54430686da94c6baebcdbba12274e37606e282",
+      "license_evidence_blob_sha": "b4a50aa08ae2643eaa07a58a06cf4b7030f93b4f",
+      "full_chord": "{title: Gracious and Holy}\n{artist: C. Michael Pilato}\n{key: Bb}\n{time: 4/4}\n{tempo: 90}\n\nVerse 1\n[Em]You made the [Gm]Earth and the [F]heavens.\n[Em]Spoke words to [Gm]form them and [F]fill them.\n[Em]So all that we [Gm]have is by [F]Your hand.\n[Gm]Gracious and [F/A]holy You [Em/Bm]are.\n[Em]You gave us [Gm]freedom and [F]purpose.\n[Em]We chose rebellion [Gm]and [F]curses.\n[Em]But hope lingered [Gm]under the [F]surface.\n[Gm]Gracious and [F/A]holy You [Em/Bm]are.\n[Gm]Gracious and [F/A]holy You [Bm]are.\n\nVerse 2\nYou are [Em]here, always with [Gm]me,\nNearer than [Bm]sacred to naked should [F/A]be.\nYou speak [Em]promises over my [Gm]shame.\n[Bm]I know that [Cm]I'll never [F]be the [Bm]same.\n\nVerse 3\n[Em]You came to dwell with Your people;\nStrengthen the downcast and feeble;\nAnd rescue us from every evil.\nGracious and holy You are.\nHumbly you gave Your life for us.\nHope is reversing our curses,\nRestoring our freedom and purpose.\nGracious and holy You are.\nGracious and holy You are.\n\nVerse 4\nYou are [Em]here, always with [Gm]me.\nNearer than [Bm]righteous to wretched should [F/A]be.\nYou speak [Em]promises over my [Gm]shame.\n[Bm]I know that [Cm]I'll never [F]be the [Bm]same.\n\nVerse 5\nNow you are [Gm]seated in [F]Heaven,\n[Em]So, by the [Gm]Spirit You've [F]given,\n[Em]We will proclaim, \"[Gm]Christ is [F]risen!\"\n[Gm]Gracious and [F/A]holy You [Em/Bm]are.\n[Gm]Gracious and [F/A]holy You [Bm]are.\n\nVerse 6\nYou are [Em]here, always with [Gm]me,\nNearer forever [Bm]than failure could [F/A]be.\nYou poured [Em]righteousness over my [Gm]shame.\nCalled me Your [Bm]child and then gave me Your [F/A]name.\nYou are [Em]here, always with [Gm]me,\nNearer forever [Bm]than failure could [F/A]be.\nYou poured [Em]righteousness over my [Gm]shame.\n[Bm]I know that [Cm]I'll never [F]be the [Bm]same.\n[Gm]I know that [Cm]I'll never [F]be the [Bm]same.\n",
+      "inline_chord_count": 84,
+      "availability": "offline_full",
+      "verification": "source_license_and_chordpro_checked",
+      "modifications": "none",
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "worshipcommons:A-wDXmIW9VI",
+      "title": "Here I Am",
+      "artist": "Keith T Hopkins",
+      "source": "WorshipCommons",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/here-i-am-A-wDXmIW9VI/sources/lyrics.chordpro",
+      "key_reported": "Eb",
+      "genre": "Gospel/Religioso",
+      "language": "English",
+      "year": 2002,
+      "bpm": 64,
+      "content_type": "chordpro",
+      "content_license": "CC-BY-4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "storage_permission": "source_declared_cc",
+      "permission_evidence": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/here-i-am-A-wDXmIW9VI/song.json",
+      "rights": {
+        "text": {
+          "license": "CC-BY",
+          "holder": "Keith T Hopkins"
+        },
+        "translation": null,
+        "tune": {
+          "license": "CC-BY",
+          "holder": "Keith T Hopkins"
+        },
+        "arrangement": {
+          "license": "CC-BY",
+          "holder": "Keith T Hopkins"
+        },
+        "recording": {
+          "license": "CC-BY",
+          "holder": "Keith T Hopkins"
+        },
+        "artwork": {
+          "license": "CC-BY",
+          "holder": "Keith T Hopkins"
+        }
+      },
+      "attribution": {
+        "required": true,
+        "text": "Keith T Hopkins",
+        "link": "https://worshipcommons.org/songs/A-wDXmIW9VI"
+      },
+      "source_blob_sha": "079ceaa9cbb5e77a88490d0793f56ae5e941784f",
+      "license_evidence_blob_sha": "18c961780ce9f142bcbe5a1db91ff493d72597d0",
+      "full_chord": "{title: Here I Am}\n{artist: Keith T Hopkins}\n{key: Eb}\n{time: 4/4}\n{tempo: 64}\n\nVerse 1\n[Eb]Lord, I [Bb]come and [Cm7]worship at Your [Ab2]feet;\n[Eb]I pour my [Bb]heart out to [Ab2]You.\n[Eb]Here I [Bb]am,  may [Cm7]all of me de-[Ab2]crease,\n[Eb]Fill me with [Bb]all of  [Ab2]You.\n\nPre-Chorus\n[Fm7]Take my [Ab]heart in Your [Bbsus4]hands  [Bb]\n[Fm7]Take my [Ab]life here I [Bbsus4]am \n\nChorus\nHere I [Eb]am,   [Bb]  [Eb]show me where to [Ab2]go.\nHere I [Eb]am,   [Bb]  [Eb]show me what to [Ab2]do.\nHere I [Eb]am,   [Bb]  [G7]take me by my [Cm]heart;\nOh, [Fm7]Lord, [Ab]take [Bbsus4]me,\n[Bb]Here I [Eb]am. [Bb] [Cm] [Ab2]\n\nVerse 2\n[Eb]Lord, Your [Bb]voice is [Cm]music to my [Ab2]soul,\n[Eb]My heart [Bb]hungers for [Ab2]You.\n[Eb]Here I [Bb]am and [Cm]I want You to [Ab2]know\n[Eb]I need [Bb]more of [Ab2]You.\n\nPre-Chorus\n[Fm7]Take my [Ab]heart in Your [Bbsus4]hands  [Bb]\n[Fm7]Take my [Ab]life here I [Bbsus4]am \n\nChorus 2\nHere I [Eb]am,   [Bb]  [Eb]show me where to [Ab2]go.\nHere I [Eb]am,   [Bb]  [Eb]show me what to [Ab2]do.\nHere I [Eb]am,   [Bb]  [G7]take me by my [Cm]heart;\nOh, [Fm7]Lord, take [Bb]me,\nOh, [Fm7]Lord, take [Bb]me,\n\nChorus Instrumental\n[Eb] [Bb] [Eb] [Ab2] \n[Eb] [Bb] [Eb] [Ab2]\n[Eb] [Bb] [G7] [Cm]\n[Fm7] [Fm7] [Bbsus4] [Bb]\n\nChorus 2\nHere I [Eb]am,   [Bb]  [Eb]show me where to [Ab2]go.\nHere I [Eb]am,   [Bb]  [Eb]show me what to [Ab2]do.\nHere I [Eb]am,   [Bb]  [G7]take me by my [Cm]heart;\nOh, [Fm7]Lord, take [Bb]me,\nOh, [Fm7]Lord, take [Bb]me\n\nOutro\n[Eb] [Bb] [Cm] oh, [Ab]Lord, take [Fm7]me [Bb]\nHere I [Eb]am. [Ab]  [Eb]\n",
+      "inline_chord_count": 119,
+      "availability": "offline_full",
+      "verification": "source_license_and_chordpro_checked",
+      "modifications": "none",
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "worshipcommons:OGxl0upv2Nj",
+      "title": "Home",
+      "artist": "C. Michael Pilato",
+      "source": "WorshipCommons",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/home-OGxl0upv2Nj/sources/lyrics.chordpro",
+      "key_reported": "D",
+      "genre": "Gospel/Religioso",
+      "language": "English",
+      "year": 2016,
+      "bpm": 69,
+      "content_type": "chordpro",
+      "content_license": "CC-BY-3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "storage_permission": "source_declared_cc",
+      "permission_evidence": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/home-OGxl0upv2Nj/song.json",
+      "rights": {
+        "text": {
+          "license": "CC-BY",
+          "basis": "published 2016",
+          "version": "3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "cmpilato"
+        },
+        "tune": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "arrangement": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "attribution": {
+        "required": true,
+        "text": "C. Michael Pilato",
+        "link": "https://github.com/cmpilato/worship-music/tree/main/Home"
+      },
+      "source_blob_sha": "4540c3f0a116d437cb653d61fdf34e9d32e9fe02",
+      "license_evidence_blob_sha": "df7d5be82b20a4e011f1266947c593fe80483ce8",
+      "full_chord": "{title: Home}\n{artist: C. Michael Pilato}\n{key: D}\n{time: 6/8}\n{tempo: 69}\n\nVerse 1\n[D]On this road I [G]walk along,\n[D]Seasons dim and [G]seasons [D]dawn\nAnd the [Bm]years keep [A]rambling [G]on.\nThey ramble [D]on.\nI know well this [G]world I [D]see,\nShared with friends and [G]family,\n[D]But a [Bm]voice keeps [A]telling [G]me\nI'm sick for [D]home.\n\nChorus\nJesus, [G]only [A]You can [Dadd2]satisfy.\n[D/F#]You alone [G]make [A]all things [Bm]new.\n[A]You're the [G]Way, the [A]Truth, the [F#m7]Life and [Bm7]I'm,\nOh I'm, [G]coming [A]home to [D]You.\n\nVerse 2\nThe rugged cross that [G]Jesus [D]bore\nDraws my thoughts towards [G]Heaven's [D]shore\nWhere the [Bm]One I'm [A]living [G]for\nPrepares my [D]home.\nLord, the beauty [G]of your [D]grace\nAnd the promise [G]of your [D]face\nBid me [Bm]make this [A]world a [G]better place\nUntil I'm [D]home.\n\nChorus\nJesus, [G]only [A]You can [Dadd2]satisfy.\n[D/F#]You alone [G]make [A]all things [Bm]new.\n[A]You're the [G]Way, the [A]Truth, the [F#m7]Life and [Bm7]I'm,\nOh I'm, [G]coming [A]home to [G]You.\n\nVerse 3\nI'm coming home!\n\nVerse 4\n[A]Jesus, [G]only [A]You can [Dadd2]satisfy.\n[D/F#]You alone [G]make [A]all things [Bm]new.\n[A]You're the [G]Way, the [A]Truth, the [F#m7]Life and [Bm7]I'm,\nOh I'm, [G]coming [A]home to [Bm]You.\nLord, I'm [G]coming [A]home to [D]You.\n\nVerse 5\nWhen my final [G]day is [D]done\nAnd this earthly [G]race is [D]run,\nI will [Bm]bow before [A]the [G]One\nWho calls me [D]home.\nYes I'll [Bm]bow before [A]the [G]One\nWho calls me [D]home.\n",
+      "inline_chord_count": 94,
+      "availability": "offline_full",
+      "verification": "source_license_and_chordpro_checked",
+      "modifications": "none",
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "worshipcommons:h_cry3KpGSG",
+      "title": "I Will Sing To You",
+      "artist": "The Psalmist, C. Michael Pilato",
+      "source": "WorshipCommons",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/i-will-sing-to-you-h_cry3KpGSG/sources/lyrics.chordpro",
+      "key_reported": "Bb",
+      "genre": "Gospel/Religioso",
+      "language": "English",
+      "year": 2013,
+      "bpm": 84,
+      "content_type": "chordpro",
+      "content_license": "CC-BY-3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "storage_permission": "source_declared_cc",
+      "permission_evidence": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/i-will-sing-to-you-h_cry3KpGSG/song.json",
+      "rights": {
+        "text": {
+          "license": "CC-BY",
+          "basis": "published 2013",
+          "version": "3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "cmpilato"
+        },
+        "tune": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "arrangement": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "attribution": {
+        "required": true,
+        "text": "The Psalmist, C. Michael Pilato",
+        "link": "https://github.com/cmpilato/worship-music/tree/main/I_Will_Sing_to_You"
+      },
+      "source_blob_sha": "760ca1510a66beadd4bb394982e3e10e95886576",
+      "license_evidence_blob_sha": "3415539a4fa7dd163693b73887cef11ca720ee3d",
+      "full_chord": "{title: I Will Sing To You}\n{artist: The Psalmist, C. Michael Pilato}\n{key: Bb}\n{time: 4/4}\n{tempo: 84}\n\nVerse 1\n[Gm]My heart is [Emmaj7]sure, O God.\n[Gm]I am secure, [Emmaj7]O God.\n[Bm]With everything my soul will sing [F]to You.\n[Gm]I will awaken [Emmaj7]the dawn.\n\nChorus\n[Em]Great are you, Lord; [Bm]higher than heavens.\n[Fsus]Your faithfulness [Em]fills the skies.\nBe exalted, O Lord, above [Bm]all the heavens\n[Fsus]And let Your glory rise!\n\nVerse 2\n[Gm]You are a [Emmaj7]given, O God.\n[Gm]You will deliver, [Emmaj7]O God.\n[Bm]Salvation You bring, so my soul will sing [F]to You.\n[Gm]I will awaken [Emmaj7]the dawn.\n\nChorus\n[Em]Great are you, Lord; [Bm]higher than heavens.\n[Fsus]Your faithfulness [Em]fills the skies.\nBe exalted, O Lord, above [Bm]all the heavens\n[Fsus]And let Your glory rise!\n\nVerse 3\n[Em]I [F/Em]will [Bm]sing to You.\n[F]I will [Gm7]sing to You.\n[Em]I [F/Em]will [Bm]praise You, O God, before [F]the world!\n",
+      "inline_chord_count": 37,
+      "availability": "offline_full",
+      "verification": "source_license_and_chordpro_checked",
+      "modifications": "none",
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "worshipcommons:6eAgjJVaMIG",
+      "title": "Let Your People Sing",
+      "artist": "C. Michael Pilato",
+      "source": "WorshipCommons",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/let-your-people-sing-6eAgjJVaMIG/sources/lyrics.chordpro",
+      "key_reported": "E",
+      "genre": "Gospel/Religioso",
+      "language": "English",
+      "year": 2017,
+      "bpm": 144,
+      "content_type": "chordpro",
+      "content_license": "CC-BY-3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "storage_permission": "source_declared_cc",
+      "permission_evidence": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/let-your-people-sing-6eAgjJVaMIG/song.json",
+      "rights": {
+        "text": {
+          "license": "CC-BY",
+          "basis": "published 2017",
+          "version": "3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "cmpilato"
+        },
+        "tune": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "arrangement": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "attribution": {
+        "required": true,
+        "text": "C. Michael Pilato",
+        "link": "https://github.com/cmpilato/worship-music/tree/main/Let_Your_People_Sing"
+      },
+      "source_blob_sha": "f53070beff62caadf3de384b22c1c7e7b57faf5c",
+      "license_evidence_blob_sha": "e21f5c8a210ae9bc5e7de08db4d460a562d547ae",
+      "full_chord": "{title: Let Your People Sing}\n{artist: C. Michael Pilato}\n{key: E}\n{time: 4/4}\n{tempo: 144}\n\nVerse 1\nLet Your [E]people sing.  What a [F#m]glorious [F#m9]thing\nTo hear [E/G#]the praises [A]of Your children!\n[B]As our [E]voices soar toward Your [F#m]throne, O [F#m9]LORD,\nReveal [E/G#]to us [A]Your holy presence.\n\nChorus\n[B]God, Your peace [Aadd2]is perfect and true.\n[Esus2]And Your grace [Aadd2]is making our hearts [E]brand new.\n[B]Through Your Word we come to know [C#m7]You,\nAnd [B]we sing to show [Amaj7]our love [B]for You.\n\nVerse 2\n[E]Let Your people sing.  Let the [F#m]heavens [F#m9]ring\nWith the music [E/G#]of all [A]Your sons and daughters.\n[B]Crafting [E]songs of praise from our [F#m]hearts ablaze\n[F#m9]With the love [E/G#]of Your children [A]for their Father.\n\nChorus\n[B]God, Your peace [Aadd2]is perfect and true.\n[Esus2]And Your grace [Aadd2]is making our hearts [E]brand new.\n[B]Through Your Word we come to know [C#m7]You,\nAnd [B]we sing to show [Amaj7]our love [B]for You.\n\nVerse 3\n[E]Hallelujah.  Hallelujah.\nHallelujah.  Hallelujah.\n\nChorus\nGod, Your peace [Aadd2]is perfect and true.\n[Esus2]And Your grace [Aadd2]is making our hearts [E]brand new.\n[B]Through Your Word we come to know [C#m7]You,\nAnd [B]we sing to show [Amaj7]our love [B]for You.\n\nVerse 4\n[E]God, Your peace [Aadd2]is perfect and true.\n[Esus2]And Your grace [Aadd2]is making our hearts [E]brand new.\n[B]Though our words [Aadd2]could [B]never explain [C#m7]You,\nWe [B]cannot contain [Amaj7]our love [B]for You.\n[C#m]So we sing to show [Amaj7]our love [B]for You.\n",
+      "inline_chord_count": 67,
+      "availability": "offline_full",
+      "verification": "source_license_and_chordpro_checked",
+      "modifications": "none",
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "worshipcommons:oxibKwTujc5",
+      "title": "More and More",
+      "artist": "C. Michael Pilato",
+      "source": "WorshipCommons",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/more-and-more-oxibKwTujc5/sources/lyrics.chordpro",
+      "key_reported": "D",
+      "genre": "Gospel/Religioso",
+      "language": "English",
+      "year": 2016,
+      "bpm": 144,
+      "content_type": "chordpro",
+      "content_license": "CC-BY-3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "storage_permission": "source_declared_cc",
+      "permission_evidence": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/more-and-more-oxibKwTujc5/song.json",
+      "rights": {
+        "text": {
+          "license": "CC-BY",
+          "basis": "published 2016",
+          "version": "3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "cmpilato"
+        },
+        "tune": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "arrangement": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "attribution": {
+        "required": true,
+        "text": "C. Michael Pilato",
+        "link": "https://github.com/cmpilato/worship-music/tree/main/More_and_More"
+      },
+      "source_blob_sha": "9fc4cd01595363f86d46f33e6c9c479463d8db94",
+      "license_evidence_blob_sha": "a0017a25eef3f28c2298f0171f65db03693b096c",
+      "full_chord": "{title: More and More}\n{artist: C. Michael Pilato}\n{key: D}\n{time: 4/4}\n{tempo: 144}\n\nVerse 1\n[D]O Lord, my God, in you [G]alone I trust,\n[D/F#]For you [Em7]have been my refuge [Bm7]all my days.\n[D]And even though the Enemy [G]will come,\n[D/F#]You rescue [Em7]me and comfort [Bm7]me always.\nWho [A/C#]is [D]like [D/F#add2]our God?\n\nChorus\n[Gadd2]As for [G]me, I will always [D]hope in You.\nI will lift [Bm7]my praise to You, more and more.\n[A]As for [G]me, I will shout [D]with joy to You.\nAs I sing [Bm7]my praise to You, more and more.\n\nVerse 2\nMy lips will tell Your deeds so marvelous,\nYour power and righteousness and Yours alone.\nYour mighty works I'll share with those to come,\n[D]Though I may not know how to share them all.\n\nChorus\nAs for me, I will always hope in You.\nI will lift my praise to You, more [Gmaj7]and more.\nAs for me, I [Bm]will shout with joy to You.\nAs I sing my praise to You, more and more.\n\nVerse 3\nThough I've seen troubles, many and bitter,\nYou will restore [D]my life again.\nIn all my struggles, [Gmaj7]You have delivered,\n[Bm]You will restore my [Asus]life again.\n[D]Though I've seen troubles, [Gmaj7]many and bitter,\n[Bm]You will restore my [Asus]life again.\n[D]In all my struggles, [Em9]You have delivered,\n[Bm/F#]You will restore my life again,\n[G]And again!\n\nChorus\n[A]As for [G]me, I will always [D]hope in You.\nI will lift [Bm]my praise to You, more and more.\n[A]As for [G]me, I will shout [D]with joy to You.\nAs I sing [Bm]my praise to You, more and more.\n\nVerse 4\nWho is like our God?\n",
+      "inline_chord_count": 44,
+      "availability": "offline_full",
+      "verification": "source_license_and_chordpro_checked",
+      "modifications": "none",
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "worshipcommons:sJOJ3UAPVzy",
+      "title": "Praise You All the Time",
+      "artist": "C. Michael Pilato",
+      "source": "WorshipCommons",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/praise-you-all-the-time-sJOJ3UAPVzy/sources/lyrics.chordpro",
+      "key_reported": "D",
+      "genre": "Gospel/Religioso",
+      "language": "English",
+      "year": 2022,
+      "bpm": 86,
+      "content_type": "chordpro",
+      "content_license": "CC-BY-3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "storage_permission": "source_declared_cc",
+      "permission_evidence": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/praise-you-all-the-time-sJOJ3UAPVzy/song.json",
+      "rights": {
+        "text": {
+          "license": "CC-BY",
+          "basis": "published 2022",
+          "version": "3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "cmpilato"
+        },
+        "tune": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "arrangement": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "attribution": {
+        "required": true,
+        "text": "C. Michael Pilato",
+        "link": "https://github.com/cmpilato/worship-music/tree/main/Praise_You_All_the_Time"
+      },
+      "source_blob_sha": "34d3970a4a7fd9d4d8f808e18aa13036782c14f2",
+      "license_evidence_blob_sha": "82670fd1014bcfd881e70cc4a689727c8744fc09",
+      "full_chord": "{title: Praise You All the Time}\n{artist: C. Michael Pilato}\n{key: D}\n{time: 4/4}\n{tempo: 86}\n\nVerse 1\n[F#m7]You're the [Gmaj7]God of the [Em]Universe.\n[Bm]You're the [Gmaj7]Treasure of [Em]utmost worth.\n[Bm]You're the [Gmaj7]Water for [A/C#]all my thirst, [D]and [G]I will praise [Bm7]You.\nYou're the [Gmaj7]Lord of the [Em]highest mountain.\n[Bm]You're the [Gmaj7]Knowledge of [Em]all that's hidden.\n[Bm]You're the [Gmaj7]Source of eternal [A/C#]wisdom, [D]and [G]I will praise [D]You.\n\nChorus\nI'll [Gmaj7]praise You in the morning sun,\nAnd [Aadd4]praise You when the day is done,\nWhen night [Bm7]falls, You're always on my [D]mind.\n[A/C#]And [Gmaj7]even as I close my eyes\nAnd bid [Aadd4]another day goodbye\nYou'll find [Bm7]that I am still inclined\n[D]To [F#m7]praise You all the time.\n\nVerse 2\nYou're the Artist of everything.\nYou're the King over every king.\nYou're the Song [Aadd4]all creation sings, and I will [Gmaj7]praise You.\nYou're the Light in the darkest places.\nYou're [A/C#]the Ruler [Em]of every nation.\nYou're the Author of [Gmaj7]my salvation, and I will praise You\n\nChorus\nI'll praise You in the morning sun,\nAnd praise You when the day [A/C#]is done,\nWhen night falls, [D]You're always on my mind.\nAnd even as I close my eyes\nAnd bid another day goodbye\nYou'll find that I am still inclined\nTo praise You [Gmaj7]all [Bm]the time.\n\nVerse 3\nPraise to [Gmaj7]the Lord, the Almighty,\nThe King of creation.\nO, my soul, praise Him\nFor He is thy health and salvation!\n\nVerse 4\nYou're the Voice when all else goes silent.\nYou're the Calm when the seas get violent.\n\nVerse 5\nI'll [Aadd4]praise You in the morning sun,\nAnd praise You when the day is done,\nWhen night [Bm7]falls, You're always on my [D]mind.\n[A/C#]And [Gmaj7]even as I close my eyes\nAnd bid [Aadd4]another day goodbye\nYou'll find [Bm7]that I am still inclined\n[A/C#]To [Gmaj7]praise You in the morning sun,\nAnd [Aadd4]praise You when the day is done,\nWhen night [Bm7]falls, You're always on my [D]mind.\nI'll [F#m7]praise You all the time.\n",
+      "inline_chord_count": 56,
+      "availability": "offline_full",
+      "verification": "source_license_and_chordpro_checked",
+      "modifications": "none",
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "worshipcommons:9-Q9_Zy0du8",
+      "title": "Precious Lord",
+      "artist": "C. Michael Pilato",
+      "source": "WorshipCommons",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/precious-lord-9-Q9_Zy0du8/sources/lyrics.chordpro",
+      "key_reported": "D",
+      "genre": "Gospel/Religioso",
+      "language": "English",
+      "year": 2015,
+      "bpm": 80,
+      "content_type": "chordpro",
+      "content_license": "CC-BY-3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "storage_permission": "source_declared_cc",
+      "permission_evidence": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/precious-lord-9-Q9_Zy0du8/song.json",
+      "rights": {
+        "text": {
+          "license": "CC-BY",
+          "basis": "published 2015",
+          "version": "3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "cmpilato"
+        },
+        "tune": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "arrangement": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "attribution": {
+        "required": true,
+        "text": "C. Michael Pilato",
+        "link": "https://github.com/cmpilato/worship-music/tree/main/Precious_Lord"
+      },
+      "source_blob_sha": "65defc901ee8496ffb58de4e37be697f368bffc3",
+      "license_evidence_blob_sha": "fed756117fdded9577928e2e00b6a3829ac546a5",
+      "full_chord": "{title: Precious Lord}\n{artist: C. Michael Pilato}\n{key: D}\n{time: 4/4}\n{tempo: 80}\n\nVerse 1\n[D]Son comes up. Blood flows [Bm7]down.\nWord made [Asus]flesh; Truth made [G]jest; curse made [D]crown.\nSun goes dark. Love's work [Bm7]done.\nLandscapes [Asus]shake; strongholds [G]quake; Love has [D]won.\n\nVerse 2\nPrecious [G]Lord, please forgive.\n[D]Draw me [G]close; help me [D]live [D/F#]for you.\n[A]Precious [D]Lord.\n\nVerse 3\nHere I stand, no defense.\n[Bm7]Stained by [Asus]sin, scrubbing [G]crimson fingerprints.\n[D]Son comes up. Day breaks [Bm7]new.\nLife beats [Asus]Death; Christ breathes [G]breath; Love breaks [D]through.\n\nVerse 4\nPrecious [G]Lord, please forgive.\n[D]Draw me [G]close; help me [D]live [D/F#]for you.\n[A]And one [Bm7]day, [G]let my reward\n[D/F#]Be the [A]sight of [G]my Precious [D]Lord.\n",
+      "inline_chord_count": 36,
+      "availability": "offline_full",
+      "verification": "source_license_and_chordpro_checked",
+      "modifications": "none",
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "worshipcommons:xNf9YOlU_7_",
+      "title": "Restore Us (Prayer for Unity)",
+      "artist": "C. Michael Pilato",
+      "source": "WorshipCommons",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/restore-us-prayer-for-unity-xNf9YOlU_7_/sources/lyrics.chordpro",
+      "key_reported": "D",
+      "genre": "Gospel/Religioso",
+      "language": "English",
+      "year": 2014,
+      "bpm": 74,
+      "content_type": "chordpro",
+      "content_license": "CC-BY-3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "storage_permission": "source_declared_cc",
+      "permission_evidence": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/restore-us-prayer-for-unity-xNf9YOlU_7_/song.json",
+      "rights": {
+        "text": {
+          "license": "CC-BY",
+          "basis": "published 2014",
+          "version": "3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "cmpilato"
+        },
+        "tune": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "arrangement": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "attribution": {
+        "required": true,
+        "text": "C. Michael Pilato",
+        "link": "https://github.com/cmpilato/worship-music/tree/main/Restore_Us_Prayer_for_Unity"
+      },
+      "source_blob_sha": "cc4b403330a18d185e03ac839a9aa9f8bfcf23c8",
+      "license_evidence_blob_sha": "ba2ad187963ad859c5dd868a2ae0070c0c78c0e8",
+      "full_chord": "{title: Restore Us (Prayer for Unity)}\n{artist: C. Michael Pilato}\n{key: D}\n{time: 4/4}\n{tempo: 74}\n\nVerse 1\n[D]When we fracture; [Asus]when we fragment;\n[Bm7]When we fall apart.\n[D]When forgiveness [Asus]seems so distant\nFrom [Bm7]every [A]injured heart.\n\nVerse 2\n[Gmaj7]Even though breath [Gadd2]is fleeting —\n[Asus]Even though hearts [Gadd2]may fail —\n[Asus]You are our strength [Gadd2]forever.\n[Asus]Restore [Gmaj7]us.\n\nVerse 3\nIn the season of disagreement\nWhen we all fall short,\nUnify [Asus]us in Christ Jesus\nTo glorify our Lord.\n\nVerse 4\nEven though breath is fleeting —\nEven though hearts may fail —\nYou are our strength forever.\nYou restore [Gmaj7]us.\nYou restore us.\n\nVerse 5\n[Asus]It bears all [Gmaj7]things,\n[A]Believes all [Bm]things,\n[F#m]And hopes all [Gmaj7]things —\n[A]Love endures.\n",
+      "inline_chord_count": 24,
+      "availability": "offline_full",
+      "verification": "source_license_and_chordpro_checked",
+      "modifications": "none",
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "worshipcommons:pesuWzYxzCE",
+      "title": "Risen and Conquering King",
+      "artist": "C. Michael Pilato",
+      "source": "WorshipCommons",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/risen-and-conquering-king-pesuWzYxzCE/sources/lyrics.chordpro",
+      "key_reported": "D",
+      "genre": "Gospel/Religioso",
+      "language": "English",
+      "year": 2016,
+      "bpm": 74,
+      "content_type": "chordpro",
+      "content_license": "CC-BY-3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "storage_permission": "source_declared_cc",
+      "permission_evidence": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/risen-and-conquering-king-pesuWzYxzCE/song.json",
+      "rights": {
+        "text": {
+          "license": "CC-BY",
+          "basis": "published 2016",
+          "version": "3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "cmpilato"
+        },
+        "tune": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "arrangement": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "attribution": {
+        "required": true,
+        "text": "C. Michael Pilato",
+        "link": "https://github.com/cmpilato/worship-music/tree/main/Risen_and_Conquering_King"
+      },
+      "source_blob_sha": "578125cd86fae4ccf11082207ae3ff13db7e7c3c",
+      "license_evidence_blob_sha": "02cfbfe47eb5c204c6277c8deacd65f1d25cc649",
+      "full_chord": "{title: Risen and Conquering King}\n{artist: C. Michael Pilato}\n{key: D}\n{time: 4/4}\n{tempo: 74}\n\nVerse 1\nGlory to Your [Gmaj7]Name!\n[Bm7]Glory to Your [Gmaj7]Name!\n[Bm7]Glory to Your [Em7]Name!\n\nChorus\n[D]Risen and [Dmaj7]conquering [D]King.\nHumbly we [Bsus2]praise.\n[D]Master of [Dmaj7]everything.\n[D]Now and always.\n\nVerse 2\n[Bm]You [Gsus2]traded splendor [A]You deserve,\n[Bm7]And [Gsus2]bought us at great [A]price.\n[D]You [Gsus2]paid a debt that [A]was not Yours\n[Bm7]And [Gsus2]brought us back to [A]life.\n[Bm7]Glory to Your [Gsus2]Name!\n\nChorus\n[D]Risen and [Dmaj7]conquering [D]King.\nHumbly we [Bsus2]praise.\n[D]Master of [Dmaj7]everything.\n[D]Now and always.\n\nVerse 3\nFulfulling what the prophets said,\nYou gave all You could give,\nThen, rising, crushed the serpent's head\nThat stillborn souls might [A]live!\n[Bm7]Glory to Your [Gmaj7]Name!\n[Bm7]Glory to Your [Gmaj7]Name!\n[Bm7]Glory to Your [Em7]Name!\n\nVerse 4\n[Dpower]Jesus, Saviour,\n[Bm7]Mighty Conqueror —\n[Asus]Now [A]and forever [G]You will [D]reign.\n",
+      "inline_chord_count": 46,
+      "availability": "offline_full",
+      "verification": "source_license_and_chordpro_checked",
+      "modifications": "none",
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "worshipcommons:ubw7ld3ZUym",
+      "title": "Shepherd of My Soul",
+      "artist": "C. Michael Pilato",
+      "source": "WorshipCommons",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/shepherd-of-my-soul-ubw7ld3ZUym/sources/lyrics.chordpro",
+      "key_reported": "F",
+      "genre": "Gospel/Religioso",
+      "language": "English",
+      "year": 2019,
+      "bpm": 81,
+      "content_type": "chordpro",
+      "content_license": "CC-BY-3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "storage_permission": "source_declared_cc",
+      "permission_evidence": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/shepherd-of-my-soul-ubw7ld3ZUym/song.json",
+      "rights": {
+        "text": {
+          "license": "CC-BY",
+          "basis": "published 2019",
+          "version": "3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "cmpilato"
+        },
+        "tune": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "arrangement": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "attribution": {
+        "required": true,
+        "text": "C. Michael Pilato",
+        "link": "https://github.com/cmpilato/worship-music/tree/main/Shepherd_of_My_Soul"
+      },
+      "source_blob_sha": "9bef1aabd6174d718f3b32ebfffe19fab875bbe2",
+      "license_evidence_blob_sha": "74c35813734fdd3d95e4402f635dfe4943a36323",
+      "full_chord": "{title: Shepherd of My Soul}\n{artist: C. Michael Pilato}\n{key: F}\n{time: 6/8}\n{tempo: 81}\n\nVerse 1\nYou are my [F]Shepherd.\nI'll want for [Bm]nothing.\nYou make me [F]lie down\nIn pastures of [C]green.\nBeside still [Dm]waters\nAnd down paths of [Bm]righteousness\n[Gm7]All for your [F]name's sake,\n[C]Shepherd, you [F]lead.\n\nVerse 2\nYou restore [Bm]my soul.  You restore [Dm7]my soul.\nSurely goodness [F]and mercy will [Csus]follow.\n[C]And I will [Dm]dwell in the house [Bm]of the Lord forever,\n[F]There with my [C]Shepherd, [Bm]Shepherd [Gm7]of my [F]soul.\n\nVerse 3\nEven when [F]walking\nDown through the [Bm]valley\nThere in [F]death's shadow\nNo evil I'll [C]fear.\nYou're always with [Dm]me.\nYour rod and staff comfort [Bm]me.\n[Gm7]Jesus, my [F]Shepherd,\n[C]You're always [F]near.\n\nVerse 4\nYou set a table before [Gm7]me,\nWith my [F/A]enemies all around.\n[Dm]Let your anointing fall on [C]me.\nLet my [F]cup overflow with your [Bm]pow'r.\n",
+      "inline_chord_count": 38,
+      "availability": "offline_full",
+      "verification": "source_license_and_chordpro_checked",
+      "modifications": "none",
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "worshipcommons:CSYCRmB9ZiU",
+      "title": "Worship the King",
+      "artist": "C. Michael Pilato",
+      "source": "WorshipCommons",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/worship-the-king-CSYCRmB9ZiU/sources/lyrics.chordpro",
+      "key_reported": "G",
+      "genre": "Gospel/Religioso",
+      "language": "English",
+      "year": 2019,
+      "bpm": 84,
+      "content_type": "chordpro",
+      "content_license": "CC-BY-3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "storage_permission": "source_declared_cc",
+      "permission_evidence": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/worship-the-king-CSYCRmB9ZiU/song.json",
+      "rights": {
+        "text": {
+          "license": "CC-BY",
+          "basis": "published 2019",
+          "version": "3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "cmpilato"
+        },
+        "tune": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "arrangement": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "attribution": {
+        "required": true,
+        "text": "C. Michael Pilato",
+        "link": "https://github.com/cmpilato/worship-music/tree/main/Worship_The_King"
+      },
+      "source_blob_sha": "4e4e96d792477b471acfec4b7ecacb0da428247c",
+      "license_evidence_blob_sha": "80b683f9131867ba47d5078cc6e3e7e51cb98981",
+      "full_chord": "{title: Worship the King}\n{artist: C. Michael Pilato}\n{key: G}\n{time: 6/8}\n{tempo: 84}\n\nVerse 1\n[Cmaj7]Oh, what a time.  [Em]Humanity [Dsus]broken.\nLong had the [C]world in [G/B]darkness [D]lain.\n[Bm]Gone were the days [Em]of prophecy spoken.\n[Dsus]Gone was the [C]age of [G/B]David's [D]reign.\n\nVerse 2\n[Bm]Oh, what a sign!  [G]The virgin girl Mary,\nCaused to conceive by God alone.\nLong-promised hope: the baby she'd carry\nOne day would claim [G/B]King David's throne.\n\nChorus\nWorship the King.  [C]Come let us [Em]now adore [D]Him.\n[C]Jesus is [G]here and we can be [D]free.\n[G]Bring ev'rything.  [C]Lay it all [Em]down before [D]Him.\n[C]Sorrow turns [G]joy for all who receive [D]Jesus the [G]King.\n\nVerse 3\n[Cmaj7]Oh, what a night [Em]in the city of [Dsus]David.\nThere where the [C]holy [G/B]child was [D]born.\n[Bm]One Son of God.  [Em]One true Messiah.\n[Dsus]One King to [C]reign forevermore!\n\nChorus\n[G]Worship the [G/B]King.  [C]Come let us [Em]now adore [D]Him.\n[C]Jesus is [G]here and we can be [D]free.\n[G]Bring ev'rything.  [C]Lay it all [Em]down before [D]Him.\n[C]Sorrow turns [G]joy for all who receive [D]Jesus the [G]King.\n\nVerse 4\nWonderful Counselor, [Cmaj7]Everlasting Father,\n[G]Prince of Peace, Mighty God, [Cmaj7]Holy One, Redeemer,\n[Em7]Emmanuel, God With Us, [Cmaj7]Living Word, Christ Jesus,\n[Am]King of [G/B]Kings and Lord of [Dsus]Lords!\n\nVerse 5\n[Cmaj7]Worship the King. Come let [Em]us now [Dsus]adore\nHim. Jesus is here [C]and we can [G/B]be free. [D]Bring\n[Bm]ev'rything. Lay it all down before [Em]Him. Sorrow turns joy\n[Dsus]for all who receive [C]Jesus the King. [G/B]Jesus is [D]King!\n",
+      "inline_chord_count": 75,
+      "availability": "offline_full",
+      "verification": "source_license_and_chordpro_checked",
+      "modifications": "none",
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "worshipcommons:ggCY04vGtip",
+      "title": "Yours Forever, Amen",
+      "artist": "C. Michael Pilato",
+      "source": "WorshipCommons",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/yours-forever-amen-ggCY04vGtip/sources/lyrics.chordpro",
+      "key_reported": "G",
+      "genre": "Gospel/Religioso",
+      "language": "English",
+      "year": 2016,
+      "bpm": 130,
+      "content_type": "chordpro",
+      "content_license": "CC-BY-3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "storage_permission": "source_declared_cc",
+      "permission_evidence": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/yours-forever-amen-ggCY04vGtip/song.json",
+      "rights": {
+        "text": {
+          "license": "CC-BY",
+          "basis": "published 2016",
+          "version": "3.0",
+          "url": "https://creativecommons.org/licenses/by/3.0/",
+          "source": "cmpilato"
+        },
+        "tune": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "arrangement": {
+          "license": "CC-BY",
+          "basis": "cmpilato",
+          "version": "3.0"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "attribution": {
+        "required": true,
+        "text": "C. Michael Pilato",
+        "link": "https://github.com/cmpilato/worship-music/tree/main/Yours_Forever_Amen"
+      },
+      "source_blob_sha": "c67e86cc2380514f9d4b2b2b2f04e2a95c0b919b",
+      "license_evidence_blob_sha": "739e7aac7bff285e0df48a9b92c668b4c54d4dfd",
+      "full_chord": "{title: Yours Forever, Amen}\n{artist: C. Michael Pilato}\n{key: G}\n{time: 4/4}\n{tempo: 130}\n\nVerse 1\n[G]Oh, Abba Father, High King of Heaven,\n[Em]Holy, [D]holy, is Your [C]Name.\n[G]Your kingdom come and Your will be done in\n[Em]Heaven above [D]and earth the [G]same.\n\nVerse 2\nOh, Abba Father, High King of Heaven,\n[Em]Give us [D]daily all we [C]need.\n[G]And please forgive us, as we forgive those,\n[Em]Who, like us, [D]caused Your Son to [C]bleed.\n\nChorus\nYours forever [Cadd9]is the kingdom!  Yours forever [Dsus]is the [D]power!\nYours forever [Cadd9]is the glory, amen!\n[G/B]Yours forever [Cadd9]is the kingdom!  Yours forever [Dsus]is the [D]power!\nYours forever [Cadd9]is the glory, amen!  [D]Amen.\n\nVerse 3\n[G]Oh, Abba Father, High King of Heaven,\n[Em]Rescue [D]us from the evil [C]one,\n[G]And lead us far from every temptation —\n[Em]This bride [D]keep spotless for Your [G]Son.\n\nChorus\nYours forever [Cadd9]is the kingdom!  Yours forever [Dsus]is the [D]power!\nYours forever [Cadd9]is the glory, amen!\n[G/B]Yours forever [Cadd9]is the kingdom!  Yours forever [Dsus]is the [D]power!\nYours forever [Cadd9]is the glory, amen!  [D]Amen.\n\nVerse 4\n[Em]To You, who's [D/F#]able to do (so much)\n[G]More than we ask or (could) [C]even imagine,\n[Em]Be endless glory, [D/F#]love and fame.\n[G]Bring endless glory (to Your name)!\n\nVerse 5\n[G]Yours forever is the kingdom! Yours forever is the power!\n[Em]Yours [D]forever is the glory, amen! [C]Yours\n[G]forever is the kingdom! Yours forever is the power! Yours forever is the\n[Em]glory, amen! Amen. [D]Yours forever, amen. Yours forever, [G]amen.\n",
+      "inline_chord_count": 58,
+      "availability": "offline_full",
+      "verification": "source_license_and_chordpro_checked",
+      "modifications": "none",
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "worshipcommons:9jxQoj5H8ma",
+      "title": "A Mighty Fortress Is Our God",
+      "artist": "Martin Luther · tr. Frederick Hedge",
+      "source": "WorshipCommons",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/a-mighty-fortress-is-our-god-9jxQoj5H8ma/song.json",
+      "key_reported": "C",
+      "genre": "Gospel/Religioso",
+      "language": "English",
+      "year": 1852,
+      "bpm": 92,
+      "content_type": "chordpro",
+      "content_license": "PD",
+      "storage_permission": "source_declared_pd",
+      "permission_evidence": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/a-mighty-fortress-is-our-god-9jxQoj5H8ma/song.json",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1852",
+          "source": "wc-seed"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "arrangement": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "recording": null,
+        "artwork": {
+          "license": "PD",
+          "basis": "worshipcommons",
+          "note": "Generated cover kept as the package's approved image; not regenerated"
+        }
+      },
+      "attribution": {
+        "text": "Martin Luther · tr. Frederick Hedge",
+        "link": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/a-mighty-fortress-is-our-god-9jxQoj5H8ma/song.json"
+      },
+      "availability": "offline_full",
+      "verification": "source_declared_PD_text_tune_arrangement_checked",
+      "full_chord": "Verse 1\nA [C]mighty fortress [G]is our [C]God, a [F]bulwark [C]never [G]fail[C]ing;\nour helper he a[G]mid the [C]flood of [F]mortal [C]ills pre[G]vail[C]ing.\nFor [G]still our ancient [Am]foe doth [Em]seek to [F]work us [G]woe —\nhis [C]craft and power are [Am]great, and, [F]armed with cruel [C]hate,\non [F]earth is [C]not his [G]e[C]qual.\n\nVerse 2\nDid [C]we in [G]our own strength [C]confide, our [F]striving [C]would [G]be\nlosing; Were not the right Man [C]on our [F]side, [C]the Man\nof [G]God's own choosing: [Am]Dost ask [Em]who that may [F]be? Christ [G]Jesus, it\nis [C]He; Lord Sabaoth, His [Am]name, from age [F]to age the [C]same,\nAnd [F]He must [C]win the [G]battle.\n\nVerse 3\nAnd [C]though this [G]world, with devils [C]filled, should [F]threaten [C]to [G]undo\nus, We will not fear, for [C]God hath [F]willed [C]His truth\nto [G]triumph through us: [Am]The Prince [Em]of Darkness grim, [F]we tremble [G]not for\nhim; [C]His rage we can [Am]endure, for lo, [F]his doom is [C]sure,\nOne [F]little word [C]shall fell [G]him.\n\nVerse 4\nThat [C]word above [G]all earthly [C]pow'rs, no [F]thanks [C]to [G]them,\nabideth; The Spirit and [C]the gifts [F]are [C]ours through\nHim [G]who with us [Am]sideth: Let [Em]goods [F]and kindred [G]go, this\nmortal [C]life also; The body [Am]they [F]may kill: God's [C]truth\nabideth [F]still, His [C]kingdom is [G]forever.",
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "worshipcommons:Ft0nnpxQbbt",
+      "title": "Abide with Me",
+      "artist": "Henry Lyte & William Monk",
+      "source": "WorshipCommons",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/abide-with-me-Ft0nnpxQbbt/song.json",
+      "key_reported": "Eb",
+      "genre": "Gospel/Religioso",
+      "language": "English",
+      "year": 1847,
+      "bpm": 66,
+      "content_type": "chordpro",
+      "content_license": "PD",
+      "storage_permission": "source_declared_pd",
+      "permission_evidence": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/abide-with-me-Ft0nnpxQbbt/song.json",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1847",
+          "source": "wc-seed"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "arrangement": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "attribution": {
+        "text": "Henry Lyte & William Monk",
+        "link": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/abide-with-me-Ft0nnpxQbbt/song.json"
+      },
+      "availability": "offline_full",
+      "verification": "source_declared_PD_text_tune_arrangement_checked",
+      "full_chord": "Verse 1\nA[Eb]bide with [Bb]me: fast [Cm]falls the [Ab]even[Eb]tide;\nthe [Eb]darkness [Ab]deepens — [Eb]Lord, with [Bb]me a[Eb]bide.\nWhen other helpers [Cm]fail and [Ab]comforts [Bb]flee,\n[Eb]help of the [Ab]helpless, [Eb]O a[Bb]bide with [Eb]me.\n\nVerse 2\nSwift to [Bb]its close ebbs [Cm]out life's [Ab]little\nday; [Eb]Earth's [Ab]joys grow [Eb]dim; its [Bb]glories pass\naway; Change and [Cm]decay in all [Ab]around [Bb]I\n[Eb]see; O Thou [Ab]who [Eb]changest not, abide with [Eb]me.\n\nVerse 3\nNot a [Bb]brief glance [Cm]I beg, [Ab]a\npassing [Eb]word; [Ab]But as [Eb]Thou [Bb]dwell'st with\nThy disciples, Lord, [Cm]Familiar, condescending, [Ab]patient, [Bb]free.\n[Eb]Come not to [Ab]sojourn, [Eb]but abide with [Eb]me.\n\nVerse 4\nCome not [Bb]in terrors, as [Cm]the King [Ab]of\nkings, [Eb]But [Ab]kind and good, [Eb]with healing in [Bb]Thy wings,\nTears for all [Cm]woes, a heart [Ab]for [Bb]every\n[Eb]plea? Come, Friend of [Ab]sinners, [Eb]and thus bide with [Eb]me.\n\nVerse 5\nThou on [Bb]my head in [Cm]early youth [Ab]didst\nsmile; [Eb]And, [Ab]though rebellious [Eb]and perverse meanwhile, [Bb]Thou hast\nnot left me, [Cm]oft as I [Ab]left [Bb]Thee,\n[Eb]On to the [Ab]close, [Eb]O Lord, abide with [Eb]me.",
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "worshipcommons:T0B8i41oasf",
+      "title": "All Hail the Power of Jesus' Name",
+      "artist": "Edward Perronet",
+      "source": "WorshipCommons",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/all-hail-the-power-of-jesus-name-T0B8i41oasf/song.json",
+      "key_reported": "G",
+      "genre": "Gospel/Religioso",
+      "language": "English",
+      "year": 1779,
+      "bpm": 88,
+      "content_type": "chordpro",
+      "content_license": "PD",
+      "storage_permission": "source_declared_pd",
+      "permission_evidence": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/all-hail-the-power-of-jesus-name-T0B8i41oasf/song.json",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1779",
+          "source": "wc-seed"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "arrangement": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "attribution": {
+        "text": "Edward Perronet",
+        "link": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/all-hail-the-power-of-jesus-name-T0B8i41oasf/song.json"
+      },
+      "availability": "offline_full",
+      "verification": "source_declared_PD_text_tune_arrangement_checked",
+      "full_chord": "Verse 1\n[G]All hail the power of [D]Jesus' [G]name! Let [C]angels [D]prostrate [G]fall;\n[G]bring forth the royal [C]dia[D]dem, and [G]crown [C]him [D]Lord of [G]all —\nbring [Em]forth the [C]royal [G]dia[Em]dem, and [G]crown [C]him, [D]crown him,\n[G]crown [C]him [D]Lord of [G]all.\n\nVerse 2\n[G]Let highborn seraphs tune the [D]lyre, [G]and as [C]they [D]tune [G]it,\n[G]fall Before His face [C]Who tunes [G]their [C]choir, [D]and crown [G]Him Lord\nof [Em]all. Before [C]His [G]face Who [G]tunes [C]their [D]choir, and\n[G]crown [C]Him [D]Lord of [G]all.\n\nVerse 3\n[G]Crown Him, ye morning stars [D]of [G]light, who [C]fixed [D]this [G]floating\n[G]ball; Now hail the [C]strength of [G]Israel's [C]might, [D]and crown [G]Him Lord\nof [Em]all. Now [C]hail [G]the strength [G]of [C]Israel's [D]might, and\n[G]crown [C]Him [D]Lord of [G]all.\n\nVerse 4\n[G]Crown Him, ye martyrs of [D]your [G]God, who [C]from [D]His [G]altar\n[G]call; Extol the Stem [C]of Jesse's [C]Rod, [D]and crown [G]Him Lord\nof [Em]all. Extol [C]the [G]Stem [G]of [C]Jesse's [D]Rod, and\n[G]crown [C]Him [D]Lord of [G]all.\n\nVerse 5\n[G]Ye seed of Israel's chosen [D]race, ye [G]ransomed from [C]the [D]fall, [G]Hail\n[G]Him Who saves you [C]by His [G]grace, [C]and [D]crown Him [G]Lord of\nall. [Em]Hail Him [C]Who [G]saves you [G]by [C]His [D]grace, and\n[G]crown [C]Him [D]Lord of [G]all.",
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "worshipcommons:YxPfAFYWOaG",
+      "title": "Amazing Grace",
+      "artist": "John Newton",
+      "source": "WorshipCommons",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/amazing-grace-YxPfAFYWOaG/song.json",
+      "key_reported": "G",
+      "genre": "Gospel/Religioso",
+      "language": "English",
+      "year": 1779,
+      "bpm": 84,
+      "content_type": "chordpro",
+      "content_license": "PD",
+      "storage_permission": "source_declared_pd",
+      "permission_evidence": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/amazing-grace-YxPfAFYWOaG/song.json",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1779",
+          "source": "wc-seed"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "arrangement": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "attribution": {
+        "text": "John Newton",
+        "link": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/amazing-grace-YxPfAFYWOaG/song.json"
+      },
+      "availability": "offline_full",
+      "verification": "source_declared_PD_text_tune_arrangement_checked",
+      "full_chord": "Verse 1\n[G]Amazing grace! how [C]sweet the [G]sound,\nthat saved a wretch like [D]me!\n[G]I once was lost, but [C]now am [G]found,\nwas [Em]blind, but [D]now I [G]see.\n\nVerse 2\n'Twas [G]grace that taught my [C]heart to [G]fear,\nand grace my fears re[D]lieved;\nhow [G]precious did that [C]grace ap[G]pear\nthe [Em]hour I [D]first be[G]lieved.\n\nVerse 3\n[G]Through many dangers, [C]toils and [G]snares,\nI have already [D]come;\n'Tis [G]grace hath brought me [C]safe thus [G]far,\nand [Em]grace will [D]lead me [G]home.\n\nVerse 4\n[G]The Lord has promised [C]good to [G]me,\nHis Word my hope se[D]cures;\n[G]He will my Shield and [C]Portion [G]be,\nas [Em]long as [D]life en[G]dures.\n\nVerse 5\n[G]Yea, when this flesh and [C]heart shall [G]fail,\nand mortal life shall [D]cease,\n[G]I shall possess, with[C]in the [G]veil,\na [Em]life of [D]joy and [G]peace.",
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "worshipcommons:0YyJoAE9Ge4",
+      "title": "Blessed Assurance",
+      "artist": "Fanny Crosby & Phoebe Knapp",
+      "source": "WorshipCommons",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/blessed-assurance-0YyJoAE9Ge4/song.json",
+      "key_reported": "D",
+      "genre": "Gospel/Religioso",
+      "language": "English",
+      "year": 1873,
+      "bpm": 92,
+      "content_type": "chordpro",
+      "content_license": "PD",
+      "storage_permission": "source_declared_pd",
+      "permission_evidence": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/blessed-assurance-0YyJoAE9Ge4/song.json",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1873",
+          "source": "wc-seed"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "arrangement": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "attribution": {
+        "text": "Fanny Crosby & Phoebe Knapp",
+        "link": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/blessed-assurance-0YyJoAE9Ge4/song.json"
+      },
+      "availability": "offline_full",
+      "verification": "source_declared_PD_text_tune_arrangement_checked",
+      "full_chord": "Verse 1\n[D]Blessed as[G]surance, [D]Jesus is [A]mine —\nO what a [G]foretaste of [D]glory di[A]vine!\n[D]Heir of sal[G]vation, [D]purchase of [Bm]God,\n[D]born of his [A]Spirit, [G]washed in his [D]blood.\n\nChorus\n[D]This is my [G]story, [D]this is my song:\npraising my [E]Savior all the day [A]long.\n[D]This is my [G]story, [D]this is my [Bm]song:\n[D]praising my [A]Savior [G]all the day [D]long.\n\nVerse 2\n[D]Perfect submission, perfect delight, [D]Visions of rapture now [A]burst on my sight;\nAngels descending bring from above Echoes [G]of mercy, whispers of [D]love. This is my\n[D]story, this is my song, Praising [D]my Savior, all the [Bm]day long;\n[D]This is my story, this is [A]my song, [G]Praising my Savior, all the [D]day long.\n\nVerse 3\n[D]Perfect submission, all is [D]at rest I in my [A]Savior am happy and\nblest, Watching and waiting, looking above, [G]Filled with His goodness, lost [D]in His love. This\n[D]is my story, this is my [D]song, Praising my Savior, all [Bm]the day\n[D]long; This is my story, this [A]is my [G]song, Praising my Savior, all the [D]day long.",
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "worshipcommons:Z8zZ1SBRMoo",
+      "title": "Holy, Holy, Holy",
+      "artist": "Reginald Heber",
+      "source": "WorshipCommons",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/holy-holy-holy-Z8zZ1SBRMoo/song.json",
+      "key_reported": "D",
+      "genre": "Gospel/Religioso",
+      "language": "English",
+      "year": 1826,
+      "bpm": 92,
+      "content_type": "chordpro",
+      "content_license": "PD",
+      "storage_permission": "source_declared_pd",
+      "permission_evidence": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/holy-holy-holy-Z8zZ1SBRMoo/song.json",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1826",
+          "source": "wc-seed"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "arrangement": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "attribution": {
+        "text": "Reginald Heber",
+        "link": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/holy-holy-holy-Z8zZ1SBRMoo/song.json"
+      },
+      "availability": "offline_full",
+      "verification": "source_declared_PD_text_tune_arrangement_checked",
+      "full_chord": "Verse 1\n[D]Holy, holy, [Bm]holy! [G]Lord God Al[D]mighty!\n[G]Early in the [D]morning our [A]song shall rise to [D]thee.\nHoly, holy, [Bm]holy! [G]Merciful and [D]mighty!\n[G]God in three [D]persons, [A]blessed Trini[D]ty!\n\nVerse 2\n[D]Holy, holy, [Bm]holy! All [G]saints adore Thee,\n[G]Casting down their [D]goldcrowns around the [A]glassy sea; Cherubim and [D]serphim\nfalling down [Bm]before [G]Thee, Who [D]was,\n[G]and is, and [D]evermore [A]shall be.\n\nVerse 3\n[D]Holy, holy, [Bm]holy! though [G]darkness hide Thee,\n[G]Though the eye of [D]sinman Thy [A]glory may not see; Only [D]Thou\nart holy; [Bm]there is [G]none beside [D]Thee,\n[G]Perfect in pow'r, in [D]love, [A]and purity.\n\nVerse 4\n[D]Holy, holy, [Bm]holy! Lord [G]God Almighty! All\n[G]Thy works shall [D]praise Name, in [A]earth, and sky, and [D]sea;\nHoly, holy, [Bm]holy; [G]merciful and [D]mighty!\n[G]God in three [D]Persons, [A]blessed Trinity!",
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "worshipcommons:WE26JDTfHyQ",
+      "title": "How Firm a Foundation",
+      "artist": "John Rippon's Selection",
+      "source": "WorshipCommons",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/how-firm-a-foundation-WE26JDTfHyQ/song.json",
+      "key_reported": "G",
+      "genre": "Gospel/Religioso",
+      "language": "English",
+      "year": 1787,
+      "bpm": 88,
+      "content_type": "chordpro",
+      "content_license": "PD",
+      "storage_permission": "source_declared_pd",
+      "permission_evidence": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/how-firm-a-foundation-WE26JDTfHyQ/song.json",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1787",
+          "source": "wc-seed"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "arrangement": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "attribution": {
+        "text": "John Rippon's Selection",
+        "link": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/how-firm-a-foundation-WE26JDTfHyQ/song.json"
+      },
+      "availability": "offline_full",
+      "verification": "source_declared_PD_text_tune_arrangement_checked",
+      "full_chord": "Verse 1\nHow [G]firm a foun[C]dation, ye [G]saints of the [D]Lord,\nis [G]laid for your [C]faith in his [G]excellent [D]word!\nWhat [G]more can he [C]say than to [G]you he hath [D]said —\nto [G]you who for [C]refuge to [G]Jesus have [D]fled?\n\nVerse 2\nIn [G]every condition, [C]in [G]sickness, in [D]health;\nin [G]poverty's vale, [C]or abounding [G]in [D]wealth;\nat [G]home and abroad, [C]on the [G]land, on the [D]sea,\nas [G]thy days demand, [C]shall thy [G]strength ever [D]be.\n\nVerse 3\nFear [G]not, I am [C]with thee, [G]O be not [D]dismayed,\nfor [G]I am thy God, [C]and will still give [G]thee [D]aid;\nI'll [G]strengthen and help [C]thee, and [G]cause thee to [D]stand,\nupheld [G]by my [C]righteous, [G]omnipotent [D]hand.\n\nVerse 4\nWhen [G]through the deep [C]waters I [G]call thee to [D]go,\nthe [G]rivers of woe [C]shall not [G]thee [D]overflow;\nfor [G]I will be [C]with thee, [G]thy troubles to [D]bless,\nand [G]sanctify to [C]thee thy [G]deepest [D]distress.\n\nVerse 5\nWhen [G]through fiery [C]trials thy [G]pathways shall [D]lie,\nmy [G]grace, all sufficient, [C]shall be [G]thy [D]supply;\nthe [G]flame shall [C]not hurt thee; [G]I only [D]design\nthy [G]dross to consume, [C]and thy [G]gold to [D]refine.",
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "worshipcommons:GZ9C6_0wlwv",
+      "title": "Jesus Loves Me",
+      "artist": "Anna Warner & William Bradbury",
+      "source": "WorshipCommons",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/jesus-loves-me-GZ9C6_0wlwv/song.json",
+      "key_reported": "C",
+      "genre": "Gospel/Religioso",
+      "language": "English",
+      "year": 1862,
+      "bpm": 84,
+      "content_type": "chordpro",
+      "content_license": "PD",
+      "storage_permission": "source_declared_pd",
+      "permission_evidence": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/jesus-loves-me-GZ9C6_0wlwv/song.json",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1862",
+          "source": "wc-seed"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "arrangement": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "attribution": {
+        "text": "Anna Warner & William Bradbury",
+        "link": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/jesus-loves-me-GZ9C6_0wlwv/song.json"
+      },
+      "availability": "offline_full",
+      "verification": "source_declared_PD_text_tune_arrangement_checked",
+      "full_chord": "Verse 1\n[C]Jesus loves me, this I know, [F]for the [C]Bible tells me so:\n[F]little ones to [C]him belong — [F]they are [C]weak, but [G]he is [C]strong.\n\nChorus\nYes, Jesus [F]loves me! [C]Yes, Jesus [G]loves me!\n[C]Yes, Jesus [F]loves me — the [C]Bible [G]tells me [C]so.\n\nVerse 2\ntle in.\nsus ble\nso.\n\nVerse 3\nforth Thee.\nsus ble\nso.",
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "worshipcommons:ggzFvLEr9mK",
+      "title": "Nearer, My God, to Thee",
+      "artist": "Sarah Adams & Lowell Mason",
+      "source": "WorshipCommons",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/nearer-my-god-to-thee-ggzFvLEr9mK/song.json",
+      "key_reported": "G",
+      "genre": "Gospel/Religioso",
+      "language": "English",
+      "year": 1841,
+      "bpm": 76,
+      "content_type": "chordpro",
+      "content_license": "PD",
+      "storage_permission": "source_declared_pd",
+      "permission_evidence": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/nearer-my-god-to-thee-ggzFvLEr9mK/song.json",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1841",
+          "source": "wc-seed"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "arrangement": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "attribution": {
+        "text": "Sarah Adams & Lowell Mason",
+        "link": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/nearer-my-god-to-thee-ggzFvLEr9mK/song.json"
+      },
+      "availability": "offline_full",
+      "verification": "source_declared_PD_text_tune_arrangement_checked",
+      "full_chord": "Verse 1\n[G]Nearer, my [D]God, to [G]thee, [C]nearer to [D]thee!\n[G]E'en though it [D]be a [Em]cross that [C]raiseth [D]me,\n[G]still all my [D]song shall [G]be: nearer, my [C]God, to thee —\n[G]nearer, my [C]God, to [D]thee, [G]nearer to [D]thee!\n\nVerse 2\n[G]Though like [D]the wanderer, [G]the [C]sun gone [D]down,\n[G]Darkness be over [D]me, [Em]my rest [C]a [D]stone.\n[G]Yet in my [D]dreams I'd [G]be nearer, [C]my God to Thee.\n[G]Then evermore [C]to be [G]Nearer to [D]Thee!\n\nVerse 3\n[G]Nearer, my [D]Lord, [G]to [C]thee, [D]Nearer\n[G]to thee! [D]Who [Em]to the [D]cross\n[G]didst come, [D]Dying [G]for me! [C]Strengthen my willing\n[G]feet, Hold [C]me [D]in [G]service [D]sweet\n\nVerse 4\n[G]Nearer, [D]O [G]Comforter, [C]Nearer [D]to\n[G]thee! Who [D]with [Em]my loving [D]Lord\n[G]Dwellest with [D]me! [G]Grant me [C]thy fellowship! Help\n[G]me [C]each [D]day [G]to [D]keep\n\nVerse 5\n[G]But to [D]be [G]nearer [C]still, [D]Bring\n[G]me, O [D]God, Not [Em]by [C]the [D]visioned\n[G]steeps Angels [D]have trod. [G]Here where [C]thy cross I\n[G]see, Jesus, [C]I [D]wait [G]for [D]thee,",
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "worshipcommons:b13IrZfZXWm",
+      "title": "Rock of Ages",
+      "artist": "Augustus Toplady & Thomas Hastings",
+      "source": "WorshipCommons",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/rock-of-ages-b13IrZfZXWm/song.json",
+      "key_reported": "Bb",
+      "genre": "Gospel/Religioso",
+      "language": "English",
+      "year": 1776,
+      "bpm": 76,
+      "content_type": "chordpro",
+      "content_license": "PD",
+      "storage_permission": "source_declared_pd",
+      "permission_evidence": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/rock-of-ages-b13IrZfZXWm/song.json",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1776",
+          "source": "wc-seed"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "arrangement": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "attribution": {
+        "text": "Augustus Toplady & Thomas Hastings",
+        "link": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/rock-of-ages-b13IrZfZXWm/song.json"
+      },
+      "availability": "offline_full",
+      "verification": "source_declared_PD_text_tune_arrangement_checked",
+      "full_chord": "Verse 1\n[Bb]Rock of Ages, [F]cleft for [Bb]me, [Eb]let me [Bb]hide my[F]self in [Bb]thee;\nlet the water [F]and the [Bb]blood, [Eb]from thy [Bb]wounded [F]side which [Bb]flowed,\n[F]be of sin the [Bb]double cure: [Eb]save from [Bb]wrath and [F]make me [Bb]pure.\n\nVerse 2\n[Bb]Not the labor [F]of my [Bb]hands [Eb]Can [Bb]fulfill Thy law's [Bb]demands;\nCould my zeal [F]no respite [Bb]know, [Eb]Could [Bb]my [F]tears forever [Bb]flow,\n[F]All for sin could [Bb]not atone; [Eb]Thou [Bb]must save, [F]and Thou [Bb]alone.\n\nVerse 3\n[Bb]Nothing in my [F]hand I [Bb]bring, [Eb]Simply to [Bb]the cross I [Bb]cling;\nNaked, come to [F]Thee for [Bb]dress; [Eb]Helpless look [Bb]to [F]Thee for [Bb]grace;\n[F]Foul, I to the [Bb]fountain fly; [Eb]Wash [Bb]me, Savior, [F]or I [Bb]die.\n\nVerse 4\n[Bb]While I draw [F]this fleeting [Bb]breath, [Eb]When mine [Bb]eyes shall close [Bb]in\ndeath, When I [F]soar to [Bb]worlds [Eb]unknown, See [Bb]Thee [F]on Thy [Bb]judgment\n[F]throne, Rock of Ages, [Bb]cleft for [Eb]me, Let [Bb]me hide [F]myself in [Bb]Thee.",
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": "worshipcommons:DmZMgNX0L6p",
+      "title": "What a Friend We Have in Jesus",
+      "artist": "Joseph Scriven & Charles Converse",
+      "source": "WorshipCommons",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/what-a-friend-we-have-in-jesus-DmZMgNX0L6p/song.json",
+      "key_reported": "F",
+      "genre": "Gospel/Religioso",
+      "language": "English",
+      "year": 1855,
+      "bpm": 80,
+      "content_type": "chordpro",
+      "content_license": "PD",
+      "storage_permission": "source_declared_pd",
+      "permission_evidence": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/what-a-friend-we-have-in-jesus-DmZMgNX0L6p/song.json",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1855",
+          "source": "wc-seed"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "arrangement": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "attribution": {
+        "text": "Joseph Scriven & Charles Converse",
+        "link": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/what-a-friend-we-have-in-jesus-DmZMgNX0L6p/song.json"
+      },
+      "availability": "offline_full",
+      "verification": "source_declared_PD_text_tune_arrangement_checked",
+      "full_chord": "Verse 1\n[F]What a friend we [Bb]have in [F]Jesus, all our [Bb]sins and [C]griefs to [F]bear!\nWhat a privilege to [Bb]car[F]ry [Dm]every[Bb]thing to [C]God in [F]prayer!\n[C]O what peace we [F]often [Bb]forfeit, [F]o what [Dm]needless [C]pain we [F]bear —\nall be[C]cause we [F]do not [Bb]car[F]ry [Dm]every[Bb]thing to [C]God in [F]prayer.\n\nVerse 2\n[F]Have we trials and [Bb]temptations? Is [F]there trouble [Bb]anywhere? We [C]should never [F]be\ndiscouraged; take it to [Bb]the [Dm]Lord in [C]prayer. Can [F]we\n[C]find a friend so [F]faithful [Bb]who [F]will [Dm]all [C]our sorrows [F]share? Jesus\nknows our every [F]weakness; take [Bb]it [Dm]to the [C]Lord in [F]prayer.\n\nVerse 3\n[F]Are we weak and [Bb]heavy laden, [F]cumbered with a [Bb]load of [C]care? Precious [F]Savior,\nstill our refuge, take [Bb]it to [Dm]the Lord [C]in prayer. [F]Do\n[C]your friends despise, forsake [F]you? [Bb]Take [F]it to the [Dm]Lord [C]in prayer! [F]In His\narms He'll take [F]and shield [Bb]you; you [Dm]will find [C]a solace [F]there.\n\nVerse 4\n[F]Blessed Savior, Thou hast [Bb]promised Thou [F]wilt all [Bb]our burdens [C]bear May [F]we\never, Lord, be bringing [Bb]all [Dm]to Thee [C]in earnest [F]prayer.\n[C]Soon in glory bright [F]unclouded [Bb]there [F]will [Dm]be [C]no need [F]for prayer\nRapture, praise and [F]endless worship [Bb]will [Dm]be our [C]sweet portion [F]there.",
+      "updated_at": "2026-12-22"
+    }
+  ]
+}
