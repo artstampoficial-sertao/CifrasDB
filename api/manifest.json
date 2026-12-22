@@ -1,0 +1,808 @@
+{
+  "schema_version": "0.5",
+  "interface_version": "1.1",
+  "publication_scope": "public_metadata_only",
+  "read_only": true,
+  "record_count": 5706,
+  "artist_count": 98,
+  "full_chord_count": 0,
+  "catalog_url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/catalogo_inicial.json",
+  "sources_url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/fontes.json",
+  "artists": [
+    {
+      "artist": "Adhemar de Campos",
+      "slug": "adhemar-de-campos",
+      "record_count": 32,
+      "full_chord_count": 0,
+      "path": "api/artistas/adhemar-de-campos.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/adhemar-de-campos.json"
+    },
+    {
+      "artist": "Alda Célia",
+      "slug": "alda-celia",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/alda-celia.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/alda-celia.json"
+    },
+    {
+      "artist": "Alexcenah Thomas",
+      "slug": "alexcenah-thomas",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/alexcenah-thomas.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/alexcenah-thomas.json"
+    },
+    {
+      "artist": "Aline Barros",
+      "slug": "aline-barros",
+      "record_count": 161,
+      "full_chord_count": 0,
+      "path": "api/artistas/aline-barros.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/aline-barros.json"
+    },
+    {
+      "artist": "Aline Brasil",
+      "slug": "aline-brasil",
+      "record_count": 28,
+      "full_chord_count": 0,
+      "path": "api/artistas/aline-brasil.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/aline-brasil.json"
+    },
+    {
+      "artist": "Ana Nóbrega",
+      "slug": "ana-nobrega",
+      "record_count": 3,
+      "full_chord_count": 0,
+      "path": "api/artistas/ana-nobrega.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/ana-nobrega.json"
+    },
+    {
+      "artist": "Anderson Freire",
+      "slug": "anderson-freire",
+      "record_count": 135,
+      "full_chord_count": 0,
+      "path": "api/artistas/anderson-freire.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/anderson-freire.json"
+    },
+    {
+      "artist": "André Valadão",
+      "slug": "andre-valadao",
+      "record_count": 4,
+      "full_chord_count": 0,
+      "path": "api/artistas/andre-valadao.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/andre-valadao.json"
+    },
+    {
+      "artist": "Andrew Reed",
+      "slug": "andrew-reed",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/andrew-reed.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/andrew-reed.json"
+    },
+    {
+      "artist": "Anna Warner & William Bradbury",
+      "slug": "anna-warner-william-bradbury",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/anna-warner-william-bradbury.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/anna-warner-william-bradbury.json"
+    },
+    {
+      "artist": "Anonymous",
+      "slug": "anonymous",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/anonymous.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/anonymous.json"
+    },
+    {
+      "artist": "Asaph Borba",
+      "slug": "asaph-borba",
+      "record_count": 15,
+      "full_chord_count": 0,
+      "path": "api/artistas/asaph-borba.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/asaph-borba.json"
+    },
+    {
+      "artist": "Augustus Toplady & Thomas Hastings",
+      "slug": "augustus-toplady-thomas-hastings",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/augustus-toplady-thomas-hastings.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/augustus-toplady-thomas-hastings.json"
+    },
+    {
+      "artist": "Birdie Bell",
+      "slug": "birdie-bell",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/birdie-bell.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/birdie-bell.json"
+    },
+    {
+      "artist": "Bruna Karla",
+      "slug": "bruna-karla",
+      "record_count": 133,
+      "full_chord_count": 0,
+      "path": "api/artistas/bruna-karla.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/bruna-karla.json"
+    },
+    {
+      "artist": "Cantor Cristão",
+      "slug": "cantor-cristao",
+      "record_count": 581,
+      "full_chord_count": 0,
+      "path": "api/artistas/cantor-cristao.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/cantor-cristao.json"
+    },
+    {
+      "artist": "Casa Worship",
+      "slug": "casa-worship",
+      "record_count": 52,
+      "full_chord_count": 0,
+      "path": "api/artistas/casa-worship.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/casa-worship.json"
+    },
+    {
+      "artist": "Cassiane",
+      "slug": "cassiane",
+      "record_count": 140,
+      "full_chord_count": 0,
+      "path": "api/artistas/cassiane.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/cassiane.json"
+    },
+    {
+      "artist": "Charles Gabriel",
+      "slug": "charles-gabriel",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/charles-gabriel.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/charles-gabriel.json"
+    },
+    {
+      "artist": "Corinhos Evangélicos",
+      "slug": "corinhos-evangelicos",
+      "record_count": 354,
+      "full_chord_count": 0,
+      "path": "api/artistas/corinhos-evangelicos.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/corinhos-evangelicos.json"
+    },
+    {
+      "artist": "Damares",
+      "slug": "damares",
+      "record_count": 3,
+      "full_chord_count": 0,
+      "path": "api/artistas/damares.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/damares.json"
+    },
+    {
+      "artist": "Daniel & Samuel",
+      "slug": "daniel-samuel",
+      "record_count": 2,
+      "full_chord_count": 0,
+      "path": "api/artistas/daniel-samuel.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/daniel-samuel.json"
+    },
+    {
+      "artist": "Daniel C. Roberts",
+      "slug": "daniel-c-roberts",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/daniel-c-roberts.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/daniel-c-roberts.json"
+    },
+    {
+      "artist": "David Quinlan",
+      "slug": "david-quinlan",
+      "record_count": 164,
+      "full_chord_count": 0,
+      "path": "api/artistas/david-quinlan.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/david-quinlan.json"
+    },
+    {
+      "artist": "Diante do Trono",
+      "slug": "diante-do-trono",
+      "record_count": 41,
+      "full_chord_count": 0,
+      "path": "api/artistas/diante-do-trono.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/diante-do-trono.json"
+    },
+    {
+      "artist": "Edward Perronet",
+      "slug": "edward-perronet",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/edward-perronet.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/edward-perronet.json"
+    },
+    {
+      "artist": "Elaine de Jesus",
+      "slug": "elaine-de-jesus",
+      "record_count": 10,
+      "full_chord_count": 0,
+      "path": "api/artistas/elaine-de-jesus.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/elaine-de-jesus.json"
+    },
+    {
+      "artist": "Eli Soares",
+      "slug": "eli-soares",
+      "record_count": 47,
+      "full_chord_count": 0,
+      "path": "api/artistas/eli-soares.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/eli-soares.json"
+    },
+    {
+      "artist": "Elton Smith, Larry Holder and Nova Aliança Igreja Cristã",
+      "slug": "elton-smith-larry-holder-and-nova-alianca-igreja-crista",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/elton-smith-larry-holder-and-nova-alianca-igreja-crista.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/elton-smith-larry-holder-and-nova-alianca-igreja-crista.json"
+    },
+    {
+      "artist": "Fanny Crosby · tr. George B. Nind",
+      "slug": "fanny-crosby-tr-george-b-nind",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/fanny-crosby-tr-george-b-nind.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/fanny-crosby-tr-george-b-nind.json"
+    },
+    {
+      "artist": "Fanny Crosby & Phoebe Knapp",
+      "slug": "fanny-crosby-phoebe-knapp",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/fanny-crosby-phoebe-knapp.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/fanny-crosby-phoebe-knapp.json"
+    },
+    {
+      "artist": "Fernanda Brum",
+      "slug": "fernanda-brum",
+      "record_count": 139,
+      "full_chord_count": 0,
+      "path": "api/artistas/fernanda-brum.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/fernanda-brum.json"
+    },
+    {
+      "artist": "Fernandinho",
+      "slug": "fernandinho",
+      "record_count": 136,
+      "full_chord_count": 0,
+      "path": "api/artistas/fernandinho.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/fernandinho.json"
+    },
+    {
+      "artist": "FHOP Music",
+      "slug": "fhop-music",
+      "record_count": 127,
+      "full_chord_count": 0,
+      "path": "api/artistas/fhop-music.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/fhop-music.json"
+    },
+    {
+      "artist": "Fruto Sagrado",
+      "slug": "fruto-sagrado",
+      "record_count": 71,
+      "full_chord_count": 0,
+      "path": "api/artistas/fruto-sagrado.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/fruto-sagrado.json"
+    },
+    {
+      "artist": "Gabriel Guedes",
+      "slug": "gabriel-guedes",
+      "record_count": 101,
+      "full_chord_count": 0,
+      "path": "api/artistas/gabriel-guedes.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/gabriel-guedes.json"
+    },
+    {
+      "artist": "Gabriela Rocha",
+      "slug": "gabriela-rocha",
+      "record_count": 116,
+      "full_chord_count": 0,
+      "path": "api/artistas/gabriela-rocha.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/gabriela-rocha.json"
+    },
+    {
+      "artist": "Harpa Cristã",
+      "slug": "harpa-crista",
+      "record_count": 640,
+      "full_chord_count": 0,
+      "path": "api/artistas/harpa-crista.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/harpa-crista.json"
+    },
+    {
+      "artist": "Isaac Watts",
+      "slug": "isaac-watts",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/isaac-watts.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/isaac-watts.json"
+    },
+    {
+      "artist": "Isadora Pompeo",
+      "slug": "isadora-pompeo",
+      "record_count": 3,
+      "full_chord_count": 0,
+      "path": "api/artistas/isadora-pompeo.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/isadora-pompeo.json"
+    },
+    {
+      "artist": "Isaiah Baltzell",
+      "slug": "isaiah-baltzell",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/isaiah-baltzell.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/isaiah-baltzell.json"
+    },
+    {
+      "artist": "Isaías Saad",
+      "slug": "isaias-saad",
+      "record_count": 55,
+      "full_chord_count": 0,
+      "path": "api/artistas/isaias-saad.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/isaias-saad.json"
+    },
+    {
+      "artist": "James Montgomery",
+      "slug": "james-montgomery",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/james-montgomery.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/james-montgomery.json"
+    },
+    {
+      "artist": "James Wallis",
+      "slug": "james-wallis",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/james-wallis.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/james-wallis.json"
+    },
+    {
+      "artist": "Jefferson & Suellen",
+      "slug": "jefferson-suellen",
+      "record_count": 2,
+      "full_chord_count": 0,
+      "path": "api/artistas/jefferson-suellen.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/jefferson-suellen.json"
+    },
+    {
+      "artist": "Joachim Neander",
+      "slug": "joachim-neander",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/joachim-neander.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/joachim-neander.json"
+    },
+    {
+      "artist": "John G. Whittier",
+      "slug": "john-g-whittier",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/john-g-whittier.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/john-g-whittier.json"
+    },
+    {
+      "artist": "John H. Newman · tr. William E. Entzminger",
+      "slug": "john-h-newman-tr-william-e-entzminger",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/john-h-newman-tr-william-e-entzminger.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/john-h-newman-tr-william-e-entzminger.json"
+    },
+    {
+      "artist": "John Newton",
+      "slug": "john-newton",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/john-newton.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/john-newton.json"
+    },
+    {
+      "artist": "John Rippon",
+      "slug": "john-rippon",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/john-rippon.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/john-rippon.json"
+    },
+    {
+      "artist": "John Rippon's Selection",
+      "slug": "john-rippon-s-selection",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/john-rippon-s-selection.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/john-rippon-s-selection.json"
+    },
+    {
+      "artist": "Josef Mohr",
+      "slug": "josef-mohr",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/josef-mohr.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/josef-mohr.json"
+    },
+    {
+      "artist": "Joseph Scriven & Charles Converse",
+      "slug": "joseph-scriven-charles-converse",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/joseph-scriven-charles-converse.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/joseph-scriven-charles-converse.json"
+    },
+    {
+      "artist": "Josiah Conder · tr. William E. Entzminger",
+      "slug": "josiah-conder-tr-william-e-entzminger",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/josiah-conder-tr-william-e-entzminger.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/josiah-conder-tr-william-e-entzminger.json"
+    },
+    {
+      "artist": "Julia Vitória",
+      "slug": "julia-vitoria",
+      "record_count": 21,
+      "full_chord_count": 0,
+      "path": "api/artistas/julia-vitoria.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/julia-vitoria.json"
+    },
+    {
+      "artist": "Julia W. Howe",
+      "slug": "julia-w-howe",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/julia-w-howe.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/julia-w-howe.json"
+    },
+    {
+      "artist": "Kemuel",
+      "slug": "kemuel",
+      "record_count": 72,
+      "full_chord_count": 0,
+      "path": "api/artistas/kemuel.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/kemuel.json"
+    },
+    {
+      "artist": "Kleber Lucas",
+      "slug": "kleber-lucas",
+      "record_count": 2,
+      "full_chord_count": 0,
+      "path": "api/artistas/kleber-lucas.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/kleber-lucas.json"
+    },
+    {
+      "artist": "Larry Holder / Elton Smith · tr. Scott Edwards",
+      "slug": "larry-holder-elton-smith-tr-scott-edwards",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/larry-holder-elton-smith-tr-scott-edwards.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/larry-holder-elton-smith-tr-scott-edwards.json"
+    },
+    {
+      "artist": "Lauriete",
+      "slug": "lauriete",
+      "record_count": 164,
+      "full_chord_count": 0,
+      "path": "api/artistas/lauriete.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/lauriete.json"
+    },
+    {
+      "artist": "Ludmila Ferber",
+      "slug": "ludmila-ferber",
+      "record_count": 56,
+      "full_chord_count": 0,
+      "path": "api/artistas/ludmila-ferber.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/ludmila-ferber.json"
+    },
+    {
+      "artist": "Mara Lima",
+      "slug": "mara-lima",
+      "record_count": 28,
+      "full_chord_count": 0,
+      "path": "api/artistas/mara-lima.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/mara-lima.json"
+    },
+    {
+      "artist": "Maria B. Borges",
+      "slug": "maria-b-borges",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/maria-b-borges.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/maria-b-borges.json"
+    },
+    {
+      "artist": "Maria Marçal",
+      "slug": "maria-marcal",
+      "record_count": 2,
+      "full_chord_count": 0,
+      "path": "api/artistas/maria-marcal.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/maria-marcal.json"
+    },
+    {
+      "artist": "Martin Luther",
+      "slug": "martin-luther",
+      "record_count": 2,
+      "full_chord_count": 0,
+      "path": "api/artistas/martin-luther.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/martin-luther.json"
+    },
+    {
+      "artist": "Martin Luther · tr. Frederick Hedge",
+      "slug": "martin-luther-tr-frederick-hedge",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/martin-luther-tr-frederick-hedge.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/martin-luther-tr-frederick-hedge.json"
+    },
+    {
+      "artist": "Mary A. Lathbury · tr. William E. Entzminger",
+      "slug": "mary-a-lathbury-tr-william-e-entzminger",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/mary-a-lathbury-tr-william-e-entzminger.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/mary-a-lathbury-tr-william-e-entzminger.json"
+    },
+    {
+      "artist": "Mattos Nascimento",
+      "slug": "mattos-nascimento",
+      "record_count": 24,
+      "full_chord_count": 0,
+      "path": "api/artistas/mattos-nascimento.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/mattos-nascimento.json"
+    },
+    {
+      "artist": "Midian Lima",
+      "slug": "midian-lima",
+      "record_count": 3,
+      "full_chord_count": 0,
+      "path": "api/artistas/midian-lima.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/midian-lima.json"
+    },
+    {
+      "artist": "Midian Lima Kids",
+      "slug": "midian-lima-kids",
+      "record_count": 15,
+      "full_chord_count": 0,
+      "path": "api/artistas/midian-lima-kids.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/midian-lima-kids.json"
+    },
+    {
+      "artist": "Ministério Apascentar de Louvor (Toque no Altar)",
+      "slug": "ministerio-apascentar-de-louvor-toque-no-altar",
+      "record_count": 120,
+      "full_chord_count": 0,
+      "path": "api/artistas/ministerio-apascentar-de-louvor-toque-no-altar.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/ministerio-apascentar-de-louvor-toque-no-altar.json"
+    },
+    {
+      "artist": "MORADA",
+      "slug": "morada",
+      "record_count": 123,
+      "full_chord_count": 0,
+      "path": "api/artistas/morada.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/morada.json"
+    },
+    {
+      "artist": "Nívea Soares",
+      "slug": "nivea-soares",
+      "record_count": 141,
+      "full_chord_count": 0,
+      "path": "api/artistas/nivea-soares.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/nivea-soares.json"
+    },
+    {
+      "artist": "Oficina G3",
+      "slug": "oficina-g3",
+      "record_count": 130,
+      "full_chord_count": 0,
+      "path": "api/artistas/oficina-g3.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/oficina-g3.json"
+    },
+    {
+      "artist": "Paulo César Baruk",
+      "slug": "paulo-cesar-baruk",
+      "record_count": 182,
+      "full_chord_count": 0,
+      "path": "api/artistas/paulo-cesar-baruk.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/paulo-cesar-baruk.json"
+    },
+    {
+      "artist": "Quatro por Um",
+      "slug": "quatro-por-um",
+      "record_count": 23,
+      "full_chord_count": 0,
+      "path": "api/artistas/quatro-por-um.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/quatro-por-um.json"
+    },
+    {
+      "artist": "Reginald Heber",
+      "slug": "reginald-heber",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/reginald-heber.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/reginald-heber.json"
+    },
+    {
+      "artist": "Régis Danese",
+      "slug": "regis-danese",
+      "record_count": 16,
+      "full_chord_count": 0,
+      "path": "api/artistas/regis-danese.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/regis-danese.json"
+    },
+    {
+      "artist": "Renascer Praise",
+      "slug": "renascer-praise",
+      "record_count": 280,
+      "full_chord_count": 0,
+      "path": "api/artistas/renascer-praise.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/renascer-praise.json"
+    },
+    {
+      "artist": "Resgate",
+      "slug": "resgate",
+      "record_count": 170,
+      "full_chord_count": 0,
+      "path": "api/artistas/resgate.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/resgate.json"
+    },
+    {
+      "artist": "Robert Robinson",
+      "slug": "robert-robinson",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/robert-robinson.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/robert-robinson.json"
+    },
+    {
+      "artist": "Rose Nascimento",
+      "slug": "rose-nascimento",
+      "record_count": 140,
+      "full_chord_count": 0,
+      "path": "api/artistas/rose-nascimento.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/rose-nascimento.json"
+    },
+    {
+      "artist": "Samuel J. Stone",
+      "slug": "samuel-j-stone",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/samuel-j-stone.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/samuel-j-stone.json"
+    },
+    {
+      "artist": "Samuel Messias",
+      "slug": "samuel-messias",
+      "record_count": 2,
+      "full_chord_count": 0,
+      "path": "api/artistas/samuel-messias.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/samuel-messias.json"
+    },
+    {
+      "artist": "Sanford F. Bennett",
+      "slug": "sanford-f-bennett",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/sanford-f-bennett.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/sanford-f-bennett.json"
+    },
+    {
+      "artist": "Săo Francisco",
+      "slug": "sao-francisco",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/sao-francisco.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/sao-francisco.json"
+    },
+    {
+      "artist": "Sérgio Lopes",
+      "slug": "sergio-lopes",
+      "record_count": 2,
+      "full_chord_count": 0,
+      "path": "api/artistas/sergio-lopes.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/sergio-lopes.json"
+    },
+    {
+      "artist": "Shirley Carvalhaes",
+      "slug": "shirley-carvalhaes",
+      "record_count": 252,
+      "full_chord_count": 0,
+      "path": "api/artistas/shirley-carvalhaes.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/shirley-carvalhaes.json"
+    },
+    {
+      "artist": "Theo Rubia",
+      "slug": "theo-rubia",
+      "record_count": 2,
+      "full_chord_count": 0,
+      "path": "api/artistas/theo-rubia.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/theo-rubia.json"
+    },
+    {
+      "artist": "Theodulph de Orleans",
+      "slug": "theodulph-de-orleans",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/theodulph-de-orleans.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/theodulph-de-orleans.json"
+    },
+    {
+      "artist": "Thomas Kelly",
+      "slug": "thomas-kelly",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/thomas-kelly.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/thomas-kelly.json"
+    },
+    {
+      "artist": "Thomas O. Chisholm",
+      "slug": "thomas-o-chisholm",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/thomas-o-chisholm.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/thomas-o-chisholm.json"
+    },
+    {
+      "artist": "Valesca Mayssa",
+      "slug": "valesca-mayssa",
+      "record_count": 2,
+      "full_chord_count": 0,
+      "path": "api/artistas/valesca-mayssa.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/valesca-mayssa.json"
+    },
+    {
+      "artist": "Vanilda Bordieri",
+      "slug": "vanilda-bordieri",
+      "record_count": 27,
+      "full_chord_count": 0,
+      "path": "api/artistas/vanilda-bordieri.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/vanilda-bordieri.json"
+    },
+    {
+      "artist": "Voz da Verdade",
+      "slug": "voz-da-verdade",
+      "record_count": 368,
+      "full_chord_count": 0,
+      "path": "api/artistas/voz-da-verdade.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/voz-da-verdade.json"
+    },
+    {
+      "artist": "William Clayton",
+      "slug": "william-clayton",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/william-clayton.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/william-clayton.json"
+    },
+    {
+      "artist": "William E. Entzminger",
+      "slug": "william-e-entzminger",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/william-e-entzminger.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/william-e-entzminger.json"
+    },
+    {
+      "artist": "William Williams",
+      "slug": "william-williams",
+      "record_count": 1,
+      "full_chord_count": 0,
+      "path": "api/artistas/william-williams.json",
+      "url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/artistas/william-williams.json"
+    }
+  ],
+  "notes": "Manifesto leve. Use catalog_url ou api/artistas/<slug>.json para carregar registros. O índice compatível api/index.json também inclui records.",
+  "catalog_revision": "0.5.1",
+  "availability_counts": {
+    "catalog_listing": 4315,
+    "song_reference": 43,
+    "song_link": 127,
+    "hymn_index": 1221
+  },
+  "sources_count": 7,
+  "import_review_url": "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/pendencias.json",
+  "last_update": "2026-12-22"
+}

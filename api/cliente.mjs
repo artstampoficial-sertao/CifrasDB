@@ -1,5 +1,5 @@
 // CifrasDB - cliente de consulta; não grava nem extrai conteúdo externo.
-export const INDEX_URL = "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/index.json";
+export const INDEX_URL = "https://raw.githubusercontent.com/artstampoficial-sertao/CifrasDB/main/api/manifest.json";
 const norm = s => String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();
 async function json(url, fetcher) {
   const res = await fetcher(url);

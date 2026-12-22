@@ -35,3 +35,6 @@ O índice e os arquivos JSON podem ser consultados diretamente por aplicativos w
 - [Fila de revisão](api/pendencias.json) para candidatos a conteúdo integral.
 - Rotas locais POST /api/import-batch e POST /api/import-chordpro: até 100 itens, prévia padrão, validação antes da gravação e deduplicação.
 - [Atualizações](api/atualizacoes.json).
+
+## Compatibilidade com aplicativos (índice 1.1)
+`api/index.json` agora contém `records` com todos os 5.706 registros, além de `artists`. `api/manifest.json` mantém somente o índice leve. As referências não contêm cifra integral: `full_chord` é nulo, e o aplicativo deve mostrar título, artista e `source_url`, não descartar esses itens. Para testar renderização de ChordPro separadamente, use `api/teste_renderizacao.json` (um exemplo artificial, fora do acervo). A API de gravação continua local.

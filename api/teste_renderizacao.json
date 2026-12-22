@@ -1,0 +1,22 @@
+{
+  "schema_version": "0.5",
+  "demo": true,
+  "record_count": 1,
+  "full_chord_count": 1,
+  "records": [
+    {
+      "id": "demo:original-001",
+      "title": "Teste de renderização — não é música do catálogo",
+      "artist": "Exemplo original de teste",
+      "key_reported": "C",
+      "genre": "Teste técnico",
+      "source": "CifrasDB",
+      "content_type": "chordpro",
+      "full_chord": "{title: Teste de renderização}\n{artist: Exemplo original de teste}\n[C]Uma nova manhã [G]chegou\n[Am]Com esperança [F]vou seguir\n",
+      "availability": "offline_full",
+      "content_license": "Exemplo técnico original, permitido para teste",
+      "storage_permission": "user_confirmed",
+      "demo": true
+    }
+  ]
+}
