@@ -57,3 +57,11 @@ O conteúdo precisa ser ChordPro ou TXT cifrado com acordes reconhecíveis, não
 python -m unittest -v
 ```
 11 testes: carga do catálogo, deduplicação, pesquisa sem acento, consulta de fontes, importação, rejeição sem autorização, exigência de acorde, preservação da origem, histórico de duas edições, vínculo de referência, consulta externa simulada e exportação.
+
+## Importação em lote (V0.5.1)
+O servidor local aceita até 100 referências/cifras próprias ou licenciadas por requisição. O modo padrão é prévia; o banco não é alterado. Todos os itens são validados antes de gravar qualquer um. A mesma entrada reaproveita seu ID.
+
+- POST /api/import-batch: {"items":[ ...objetos no formato de /api/imports... ],"commit":false}
+- POST /api/import-chordpro: {"chordpro":"{title: Teste}\\n{artist: Autor}\\n[C]Texto fictício [G]fim","permission_confirmed":true,"permission_evidence":"Autoria própria","content_license":"Autoral","commit":false}
+A importação ChordPro lê cada diretiva {title: ...} ou {t: ...}; aceita {artist: ...} ou {a: ...}. Se faltar artista, informe artist no objeto de requisição. Confirme a autorização aplicável a todos os itens, revise a prévia, e reenvie o mesmo objeto com commit:true. Para arquivos com permissões diferentes, use import-batch por item. Limite HTTP 2,1 MB. Nenhum arquivo ou letra é baixado da fonte pelo servidor.
+Essas rotas são locais, não expostas pelo GitHub Raw. Nunca coloque as cifras pessoais em repositório público. O SongSelect foi cadastrado como fonte licenciada para consulta e exportação permitida pelo contrato aplicável; não foi integrada sua API.

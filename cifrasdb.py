@@ -12,7 +12,7 @@ from pathlib import Path
 from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 from datetime import datetime, timezone
 from cifrasdb_importador import fetch, convert
-from integracao import norm, sources, search_plan, import_record, version_record, external_lookup
+from integracao import norm, sources, search_plan, import_record, version_record, external_lookup, batch_import
 
 ROOT = Path(__file__).resolve().parent
 GH = "https://api.github.com/repos/ChurchApps/WorshipCommonsContent/contents/songs/pt"
@@ -198,11 +198,14 @@ class Handler(BaseHTTPRequestHandler):
         if self.headers.get("Origin") not in (None, "http://"+self.headers.get("Host","")):
             return self.reply({"error":"Origem inválida"},403)
         try:
-            if self.path not in ("/api/references","/api/imports","/api/versions"): return self.reply({"error":"Não encontrado"},404)
+            if self.path not in ("/api/references","/api/imports","/api/versions","/api/import-batch","/api/import-chordpro"): return self.reply({"error":"Não encontrado"},404)
             if self.headers.get_content_type()!="application/json": raise ValueError("Use JSON")
             n=int(self.headers.get("Content-Length","0"))
             if not 0<n<=2_100_000: raise ValueError("Tamanho inválido")
             d=json.loads(self.rfile.read(n))
+            if self.path in ("/api/import-batch","/api/import-chordpro"):
+                result=batch_import(self.server.db,d,from_chordpro=self.path=="/api/import-chordpro")
+                return self.reply(result,201 if result.get("inserted") else 200)
             if self.path=="/api/imports": r=import_record(self.server.db,d)
             elif self.path=="/api/versions": r=version_record(self.server.db,d)
             else: r=reference(d["title"],d["artist"],d["url"])

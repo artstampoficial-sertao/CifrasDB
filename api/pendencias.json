@@ -1,0 +1,1206 @@
+{
+  "schema_version": "0.5",
+  "record_count": 43,
+  "full_chord_count_public": 0,
+  "notes": "Lista de candidatos para revisão de permissões e de conteúdo. Não representa cifras integrais importadas.",
+  "records": [
+    {
+      "id": "worshipcommons:Qrxmop8DMtt",
+      "title": "Ouço o Clamor do Bom Pastor",
+      "artist": "Alexcenah Thomas",
+      "language": "Portuguese",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/tree/main/songs/pt/ou%C3%A7o-o-clamor-do-bom-pastor-Qrxmop8DMtt",
+      "license_reported": "PD",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1885",
+          "source": "cyber-hymnal"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "cyber-hymnal"
+        },
+        "arrangement": null,
+        "recording": null,
+        "artwork": {
+          "license": "PD",
+          "basis": "worshipcommons",
+          "note": "Generated cover kept as the package's approved image; not regenerated"
+        }
+      },
+      "inline_chord_count": 0,
+      "status": "review_required",
+      "reason": "Arranjo não identificado; verificar tradução e direitos."
+    },
+    {
+      "id": "worshipcommons:cFE3lGoP0HE",
+      "title": "Auxílio Divino",
+      "artist": "Andrew Reed",
+      "language": "Portuguese",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/tree/main/songs/pt/aux%C3%ADlio-divino-cFE3lGoP0HE",
+      "license_reported": "PD",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1787",
+          "source": "cyber-hymnal"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "cyber-hymnal"
+        },
+        "arrangement": null,
+        "recording": null,
+        "artwork": {
+          "license": "PD",
+          "basis": "worshipcommons",
+          "note": "Generated cover kept as the package's approved image; not regenerated"
+        }
+      },
+      "inline_chord_count": 0,
+      "status": "review_required",
+      "reason": "Arranjo não identificado; verificar tradução e direitos."
+    },
+    {
+      "id": "worshipcommons:GZ9C6_0wlwv",
+      "title": "Jesus Loves Me",
+      "artist": "Anna Warner & William Bradbury",
+      "language": "English",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/jesus-loves-me-GZ9C6_0wlwv/sources/lyrics.chordpro",
+      "license_reported": "PD (declared by source; territorial review)",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1862",
+          "source": "wc-seed"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "arrangement": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "inline_chord_count": 17,
+      "status": "review_required",
+      "reason": "Fonte declara domínio público nos EUA; verificar direitos locais e da versão antes de publicar."
+    },
+    {
+      "id": "worshipcommons:Ymqg0o-kxul",
+      "title": "Ó Jesus, és meu Guardião",
+      "artist": "Anonymous",
+      "language": "Portuguese",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/tree/main/songs/pt/%C3%B3-jesus-%C3%A9s-meu-guardi%C3%A3o-Ymqg0o-kxul",
+      "license_reported": "PD",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "No copyright notice on its Cyber Hymnal page; words anonymous or pre-1931, tune pre-1931",
+          "source": "cyber-hymnal",
+          "url": "http://web.archive.org/web/20211226110045/http://www.hymntime.com/tch/non/pt/o/j/e/m/ojemguar.htm",
+          "evidence": "grants/cyber-hymnal-dedication.txt"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "cyber-hymnal"
+        },
+        "arrangement": null,
+        "recording": null,
+        "artwork": {
+          "license": "PD",
+          "basis": "worshipcommons",
+          "note": "Generated cover kept as the package's approved image; not regenerated"
+        }
+      },
+      "inline_chord_count": 0,
+      "status": "review_required",
+      "reason": "Arranjo não identificado; verificar tradução e direitos."
+    },
+    {
+      "id": "worshipcommons:b13IrZfZXWm",
+      "title": "Rock of Ages",
+      "artist": "Augustus Toplady & Thomas Hastings",
+      "language": "English",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/rock-of-ages-b13IrZfZXWm/sources/lyrics.chordpro",
+      "license_reported": "PD (declared by source; territorial review)",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1776",
+          "source": "wc-seed"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "arrangement": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "inline_chord_count": 73,
+      "status": "review_required",
+      "reason": "Fonte declara domínio público nos EUA; verificar direitos locais e da versão antes de publicar."
+    },
+    {
+      "id": "worshipcommons:t9c5Wkt1B_R",
+      "title": "Jesus Te Entende",
+      "artist": "Birdie Bell",
+      "language": "Portuguese",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/tree/main/songs/pt/jesus-te-entende-t9c5Wkt1B_R",
+      "license_reported": "PD",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1901",
+          "source": "cyber-hymnal"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "cyber-hymnal"
+        },
+        "arrangement": null,
+        "recording": null,
+        "artwork": {
+          "license": "PD",
+          "basis": "worshipcommons",
+          "note": "Generated cover kept as the package's approved image; not regenerated"
+        }
+      },
+      "inline_chord_count": 0,
+      "status": "review_required",
+      "reason": "Arranjo não identificado; verificar tradução e direitos."
+    },
+    {
+      "id": "worshipcommons:tfp2CwvKGau",
+      "title": "Não Tardará a Volta do Senhor",
+      "artist": "Charles Gabriel",
+      "language": "Portuguese",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/tree/main/songs/pt/n%C3%A3o-tardar%C3%A1-a-volta-do-senhor-tfp2CwvKGau",
+      "license_reported": "PD",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "No copyright notice on its Cyber Hymnal page; anonymous Portuguese words; tune Charles H. Gabriel's Awakening Chorus (1905)",
+          "source": "cyber-hymnal",
+          "url": "http://web.archive.org/web/20190923091131/http://hymntime.com/tch/non/pt/n/a/o/t/naotarda.htm",
+          "evidence": "grants/cyber-hymnal-dedication.txt"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "cyber-hymnal"
+        },
+        "arrangement": null,
+        "recording": null,
+        "artwork": {
+          "license": "PD",
+          "basis": "worshipcommons",
+          "note": "Generated cover kept as the package's approved image; not regenerated"
+        }
+      },
+      "inline_chord_count": 0,
+      "status": "review_required",
+      "reason": "Arranjo não identificado; verificar tradução e direitos."
+    },
+    {
+      "id": "worshipcommons:XL4dgOo4Vdw",
+      "title": "Com Braço Forte",
+      "artist": "Daniel C. Roberts",
+      "language": "Portuguese",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/tree/main/songs/pt/com-bra%C3%A7o-forte-XL4dgOo4Vdw",
+      "license_reported": "PD",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1876",
+          "source": "cyber-hymnal"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "cyber-hymnal"
+        },
+        "arrangement": null,
+        "recording": null,
+        "artwork": null
+      },
+      "inline_chord_count": 0,
+      "status": "review_required",
+      "reason": "Arranjo não identificado; verificar tradução e direitos."
+    },
+    {
+      "id": "worshipcommons:T0B8i41oasf",
+      "title": "All Hail the Power of Jesus' Name",
+      "artist": "Edward Perronet",
+      "language": "English",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/all-hail-the-power-of-jesus-name-T0B8i41oasf/sources/lyrics.chordpro",
+      "license_reported": "PD (declared by source; territorial review)",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1779",
+          "source": "wc-seed"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "arrangement": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "inline_chord_count": 111,
+      "status": "review_required",
+      "reason": "Fonte declara domínio público nos EUA; verificar direitos locais e da versão antes de publicar."
+    },
+    {
+      "id": "worshipcommons:baUQ3_e3fjr",
+      "title": "A Balada Da Cruz",
+      "artist": "Elton Smith, Larry Holder and Nova Aliança Igreja Cristã",
+      "language": "Portuguese",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/tree/main/songs/pt/a-balada-da-cruz-baUQ3_e3fjr",
+      "license_reported": "larry-holder",
+      "rights": {
+        "text": {
+          "license": "larry-holder",
+          "holder": "Elton Smith, Larry Holder and Nova Aliança Igreja Cristã"
+        },
+        "translation": null,
+        "tune": {
+          "license": "larry-holder",
+          "holder": "Elton Smith, Larry Holder and Nova Aliança Igreja Cristã"
+        },
+        "arrangement": {
+          "license": "larry-holder",
+          "holder": "Elton Smith, Larry Holder and Nova Aliança Igreja Cristã"
+        },
+        "recording": {
+          "license": "larry-holder",
+          "holder": "Elton Smith, Larry Holder and Nova Aliança Igreja Cristã"
+        },
+        "artwork": {
+          "license": "larry-holder",
+          "holder": "Elton Smith, Larry Holder and Nova Aliança Igreja Cristã"
+        }
+      },
+      "inline_chord_count": 0,
+      "status": "review_required",
+      "reason": "Verificar licença da versão completa e traduções."
+    },
+    {
+      "id": "worshipcommons:0YyJoAE9Ge4",
+      "title": "Blessed Assurance",
+      "artist": "Fanny Crosby & Phoebe Knapp",
+      "language": "English",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/blessed-assurance-0YyJoAE9Ge4/sources/lyrics.chordpro",
+      "license_reported": "PD (declared by source; territorial review)",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1873",
+          "source": "wc-seed"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "arrangement": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "inline_chord_count": 52,
+      "status": "review_required",
+      "reason": "Fonte declara domínio público nos EUA; verificar direitos locais e da versão antes de publicar."
+    },
+    {
+      "id": "worshipcommons:x7PQuitv4bd",
+      "title": "Que Segurança (Nind)",
+      "artist": "Fanny Crosby · tr. George B. Nind",
+      "language": "Portuguese",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/tree/main/songs/pt/que-seguran%C3%A7a-nind-x7PQuitv4bd",
+      "license_reported": "PD",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1890",
+          "source": "cyber-hymnal"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "cyber-hymnal"
+        },
+        "arrangement": null,
+        "recording": null,
+        "artwork": null
+      },
+      "inline_chord_count": 0,
+      "status": "review_required",
+      "reason": "Arranjo não identificado; verificar tradução e direitos."
+    },
+    {
+      "id": "worshipcommons:5XkXjIIePgD",
+      "title": "When I Survey the Wondrous Cross",
+      "artist": "Isaac Watts",
+      "language": "English",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/when-i-survey-the-wondrous-cross-5XkXjIIePgD/sources/lyrics.chordpro",
+      "license_reported": "PD (declared by source; territorial review)",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1707",
+          "source": "wc-seed"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "arrangement": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "inline_chord_count": 72,
+      "status": "review_required",
+      "reason": "Fonte declara domínio público nos EUA; verificar direitos locais e da versão antes de publicar."
+    },
+    {
+      "id": "worshipcommons:ukbqUoyrdKs",
+      "title": "Anseio Trabalhar por Meu Senhor",
+      "artist": "Isaiah Baltzell",
+      "language": "Portuguese",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/tree/main/songs/pt/anseio-trabalhar-por-meu-senhor-ukbqUoyrdKs",
+      "license_reported": "PD",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1880",
+          "source": "cyber-hymnal"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "cyber-hymnal"
+        },
+        "arrangement": null,
+        "recording": null,
+        "artwork": {
+          "license": "PD",
+          "basis": "worshipcommons",
+          "note": "Generated cover kept as the package's approved image; not regenerated"
+        }
+      },
+      "inline_chord_count": 0,
+      "status": "review_required",
+      "reason": "Arranjo não identificado; verificar tradução e direitos."
+    },
+    {
+      "id": "worshipcommons:thJTkEnqtkv",
+      "title": "Um Pobre e Aflito Viajor",
+      "artist": "James Montgomery",
+      "language": "Portuguese",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/tree/main/songs/pt/um-pobre-e-aflito-viajor-thJTkEnqtkv",
+      "license_reported": "PD",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1771",
+          "source": "cyber-hymnal"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "cyber-hymnal"
+        },
+        "arrangement": null,
+        "recording": null,
+        "artwork": {
+          "license": "PD",
+          "basis": "worshipcommons",
+          "note": "Generated cover kept as the package's approved image; not regenerated"
+        }
+      },
+      "inline_chord_count": 0,
+      "status": "review_required",
+      "reason": "Arranjo não identificado; verificar tradução e direitos."
+    },
+    {
+      "id": "worshipcommons:RMCBrQA62VS",
+      "title": "Vinde, Ó Filhos do Senhor",
+      "artist": "James Wallis",
+      "language": "Portuguese",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/tree/main/songs/pt/vinde-%C3%B3-filhos-do-senhor-RMCBrQA62VS",
+      "license_reported": "PD",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1861",
+          "source": "cyber-hymnal"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "cyber-hymnal"
+        },
+        "arrangement": null,
+        "recording": null,
+        "artwork": {
+          "license": "PD",
+          "basis": "worshipcommons",
+          "note": "Generated cover kept as the package's approved image; not regenerated"
+        }
+      },
+      "inline_chord_count": 0,
+      "status": "review_required",
+      "reason": "Arranjo não identificado; verificar tradução e direitos."
+    },
+    {
+      "id": "worshipcommons:fwpaTHcJGEE",
+      "title": "Louvai a Deus",
+      "artist": "Joachim Neander",
+      "language": "Portuguese",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/tree/main/songs/pt/louvai-a-deus-fwpaTHcJGEE",
+      "license_reported": "PD",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1680",
+          "source": "cyber-hymnal"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "cyber-hymnal"
+        },
+        "arrangement": null,
+        "recording": null,
+        "artwork": null
+      },
+      "inline_chord_count": 0,
+      "status": "review_required",
+      "reason": "Arranjo não identificado; verificar tradução e direitos."
+    },
+    {
+      "id": "worshipcommons:zRkpx4LKd0B",
+      "title": "O Querer de Deus",
+      "artist": "John G. Whittier",
+      "language": "Portuguese",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/tree/main/songs/pt/o-querer-de-deus-zRkpx4LKd0B",
+      "license_reported": "PD",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1856",
+          "source": "cyber-hymnal"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "cyber-hymnal"
+        },
+        "arrangement": null,
+        "recording": null,
+        "artwork": {
+          "license": "PD",
+          "basis": "worshipcommons",
+          "note": "Generated cover kept as the package's approved image; not regenerated"
+        }
+      },
+      "inline_chord_count": 0,
+      "status": "review_required",
+      "reason": "Arranjo não identificado; verificar tradução e direitos."
+    },
+    {
+      "id": "worshipcommons:qQpaYDep2ZF",
+      "title": "Luz Benigna",
+      "artist": "John H. Newman · tr. William E. Entzminger",
+      "language": "Portuguese",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/tree/main/songs/pt/luz-benigna-qQpaYDep2ZF",
+      "license_reported": "PD",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1833",
+          "source": "cyber-hymnal"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "cyber-hymnal"
+        },
+        "arrangement": null,
+        "recording": null,
+        "artwork": null
+      },
+      "inline_chord_count": 0,
+      "status": "review_required",
+      "reason": "Arranjo não identificado; verificar tradução e direitos."
+    },
+    {
+      "id": "worshipcommons:YxPfAFYWOaG",
+      "title": "Amazing Grace",
+      "artist": "John Newton",
+      "language": "English",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/amazing-grace-YxPfAFYWOaG/sources/lyrics.chordpro",
+      "license_reported": "PD (declared by source; territorial review)",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1779",
+          "source": "wc-seed"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "arrangement": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "inline_chord_count": 50,
+      "status": "review_required",
+      "reason": "Fonte declara domínio público nos EUA; verificar direitos locais e da versão antes de publicar."
+    },
+    {
+      "id": "worshipcommons:6DrrL1zAK5h",
+      "title": "Que Firme Alicerce",
+      "artist": "John Rippon",
+      "language": "Portuguese",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/tree/main/songs/pt/que-firme-alicerce-6DrrL1zAK5h",
+      "license_reported": "PD",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1787",
+          "source": "cyber-hymnal"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "cyber-hymnal"
+        },
+        "arrangement": null,
+        "recording": null,
+        "artwork": null
+      },
+      "inline_chord_count": 0,
+      "status": "review_required",
+      "reason": "Arranjo não identificado; verificar tradução e direitos."
+    },
+    {
+      "id": "worshipcommons:WE26JDTfHyQ",
+      "title": "How Firm a Foundation",
+      "artist": "John Rippon's Selection",
+      "language": "English",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/how-firm-a-foundation-WE26JDTfHyQ/sources/lyrics.chordpro",
+      "license_reported": "PD (declared by source; territorial review)",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1787",
+          "source": "wc-seed"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "arrangement": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "inline_chord_count": 80,
+      "status": "review_required",
+      "reason": "Fonte declara domínio público nos EUA; verificar direitos locais e da versão antes de publicar."
+    },
+    {
+      "id": "worshipcommons:lwSvpBLI_f4",
+      "title": "Noite de Paz",
+      "artist": "Josef Mohr",
+      "language": "Portuguese",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/tree/main/songs/pt/noite-de-paz-lwSvpBLI_f4",
+      "license_reported": "PD",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1816",
+          "source": "cyber-hymnal"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "cyber-hymnal"
+        },
+        "arrangement": null,
+        "recording": null,
+        "artwork": null
+      },
+      "inline_chord_count": 0,
+      "status": "review_required",
+      "reason": "Arranjo não identificado; verificar tradução e direitos."
+    },
+    {
+      "id": "worshipcommons:DmZMgNX0L6p",
+      "title": "What a Friend We Have in Jesus",
+      "artist": "Joseph Scriven & Charles Converse",
+      "language": "English",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/what-a-friend-we-have-in-jesus-DmZMgNX0L6p/sources/lyrics.chordpro",
+      "license_reported": "PD (declared by source; territorial review)",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1855",
+          "source": "wc-seed"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "arrangement": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "inline_chord_count": 93,
+      "status": "review_required",
+      "reason": "Fonte declara domínio público nos EUA; verificar direitos locais e da versão antes de publicar."
+    },
+    {
+      "id": "worshipcommons:JJTqcHyEfJr",
+      "title": "Cada Dia",
+      "artist": "Josiah Conder · tr. William E. Entzminger",
+      "language": "Portuguese",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/tree/main/songs/pt/cada-dia-JJTqcHyEfJr",
+      "license_reported": "PD",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1859",
+          "source": "cyber-hymnal"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "cyber-hymnal"
+        },
+        "arrangement": null,
+        "recording": null,
+        "artwork": {
+          "license": "PD",
+          "basis": "worshipcommons",
+          "note": "Generated cover kept as the package's approved image; not regenerated"
+        }
+      },
+      "inline_chord_count": 0,
+      "status": "review_required",
+      "reason": "Arranjo não identificado; verificar tradução e direitos."
+    },
+    {
+      "id": "worshipcommons:orlormneXN3",
+      "title": "Marchando vem Jesus!",
+      "artist": "Julia W. Howe",
+      "language": "Portuguese",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/tree/main/songs/pt/marchando-vem-jesus-orlormneXN3",
+      "license_reported": "PD",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1861",
+          "source": "cyber-hymnal"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "cyber-hymnal"
+        },
+        "arrangement": null,
+        "recording": null,
+        "artwork": null
+      },
+      "inline_chord_count": 45,
+      "status": "review_required",
+      "reason": "Arranjo não identificado; verificar tradução e direitos."
+    },
+    {
+      "id": "worshipcommons:Vc3XWFvZ8Oc",
+      "title": "Todo Meu Ser",
+      "artist": "Larry Holder / Elton Smith · tr. Scott Edwards",
+      "language": "Portuguese",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/tree/main/songs/pt/todo-meu-ser-Vc3XWFvZ8Oc",
+      "license_reported": "larry-holder",
+      "rights": {
+        "text": {
+          "license": "larry-holder",
+          "basis": "translation published on songsofpraise.org; tr. Scott Edwards",
+          "source": "songs-of-praise",
+          "url": "https://larryholdermusic.org/copyright.html"
+        },
+        "translation": {
+          "license": "larry-holder",
+          "basis": "songs-of-praise",
+          "holder": "Scott Edwards"
+        },
+        "tune": null,
+        "arrangement": null,
+        "recording": {
+          "license": "larry-holder",
+          "basis": "recording posted for free download on songsofpraise.org; non-profit grant",
+          "source": "songs-of-praise"
+        },
+        "artwork": null
+      },
+      "inline_chord_count": 0,
+      "status": "review_required",
+      "reason": "Arranjo não identificado; verificar tradução e direitos."
+    },
+    {
+      "id": "worshipcommons:juYtuaNx42J",
+      "title": "Confia no Senhor‏",
+      "artist": "Maria B. Borges",
+      "language": "Portuguese",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/tree/main/songs/pt/confia-no-senhor-juYtuaNx42J",
+      "license_reported": "PD",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "2007 translation posted by The Cyber Hymnal with permission and marked freely usable (\"domínio público\"); the original words and tune are public domain",
+          "source": "cyber-hymnal",
+          "url": "http://web.archive.org/web/20211226100849/http://www.hymntime.com/tch/non/pt/c/o/n/s/consenho.htm",
+          "evidence": "grants/cyber-hymnal-dedication.txt"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "cyber-hymnal"
+        },
+        "arrangement": null,
+        "recording": null,
+        "artwork": {
+          "license": "PD",
+          "basis": "worshipcommons",
+          "note": "Generated cover kept as the package's approved image; not regenerated"
+        }
+      },
+      "inline_chord_count": 0,
+      "status": "review_required",
+      "reason": "Arranjo não identificado; verificar tradução e direitos."
+    },
+    {
+      "id": "worshipcommons:4cGFZXlJSq9",
+      "title": "Castelo Forte",
+      "artist": "Martin Luther",
+      "language": "Portuguese",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/tree/main/songs/pt/castelo-forte-4cGFZXlJSq9",
+      "license_reported": "PD",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1529",
+          "source": "cyber-hymnal"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "cyber-hymnal"
+        },
+        "arrangement": null,
+        "recording": null,
+        "artwork": null
+      },
+      "inline_chord_count": 0,
+      "status": "review_required",
+      "reason": "Arranjo não identificado; verificar tradução e direitos."
+    },
+    {
+      "id": "worshipcommons:8_7cdDmAMA3",
+      "title": "Forte Rocha",
+      "artist": "Martin Luther",
+      "language": "Portuguese",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/tree/main/songs/pt/forte-rocha-8_7cdDmAMA3",
+      "license_reported": "PD",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1529",
+          "source": "cyber-hymnal"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "cyber-hymnal"
+        },
+        "arrangement": null,
+        "recording": null,
+        "artwork": null
+      },
+      "inline_chord_count": 0,
+      "status": "review_required",
+      "reason": "Arranjo não identificado; verificar tradução e direitos."
+    },
+    {
+      "id": "worshipcommons:9jxQoj5H8ma",
+      "title": "A Mighty Fortress Is Our God",
+      "artist": "Martin Luther · tr. Frederick Hedge",
+      "language": "English",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/a-mighty-fortress-is-our-god-9jxQoj5H8ma/sources/lyrics.chordpro",
+      "license_reported": "PD (declared by source; territorial review)",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1852",
+          "source": "wc-seed"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "arrangement": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "recording": null,
+        "artwork": {
+          "license": "PD",
+          "basis": "worshipcommons",
+          "note": "Generated cover kept as the package's approved image; not regenerated"
+        }
+      },
+      "inline_chord_count": 89,
+      "status": "review_required",
+      "reason": "Fonte declara domínio público nos EUA; verificar direitos locais e da versão antes de publicar."
+    },
+    {
+      "id": "worshipcommons:Qe81SdPkALi",
+      "title": "Ao Deus Santo",
+      "artist": "Mary A. Lathbury · tr. William E. Entzminger",
+      "language": "Portuguese",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/tree/main/songs/pt/ao-deus-santo-Qe81SdPkALi",
+      "license_reported": "PD",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1877",
+          "source": "cyber-hymnal"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "cyber-hymnal"
+        },
+        "arrangement": null,
+        "recording": null,
+        "artwork": {
+          "license": "PD",
+          "basis": "worshipcommons",
+          "note": "Generated cover kept as the package's approved image; not regenerated"
+        }
+      },
+      "inline_chord_count": 0,
+      "status": "review_required",
+      "reason": "Arranjo não identificado; verificar tradução e direitos."
+    },
+    {
+      "id": "worshipcommons:Z8zZ1SBRMoo",
+      "title": "Holy, Holy, Holy",
+      "artist": "Reginald Heber",
+      "language": "English",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/holy-holy-holy-Z8zZ1SBRMoo/sources/lyrics.chordpro",
+      "license_reported": "PD (declared by source; territorial review)",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1826",
+          "source": "wc-seed"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "arrangement": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "inline_chord_count": 54,
+      "status": "review_required",
+      "reason": "Fonte declara domínio público nos EUA; verificar direitos locais e da versão antes de publicar."
+    },
+    {
+      "id": "worshipcommons:FMd8ryghVRb",
+      "title": "Come Thou Fount Of Every Blessing",
+      "artist": "Robert Robinson",
+      "language": "English",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/blob/main/songs/en/come-thou-fount-of-every-blessing-FMd8ryghVRb/sources/lyrics.chordpro",
+      "license_reported": "PD (declared by source; territorial review)",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1758",
+          "source": "open-hymnal"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "arrangement": {
+          "license": "PD",
+          "basis": "open-hymnal"
+        },
+        "recording": null,
+        "artwork": null
+      },
+      "inline_chord_count": 100,
+      "status": "review_required",
+      "reason": "Fonte declara domínio público nos EUA; verificar direitos locais e da versão antes de publicar."
+    },
+    {
+      "id": "worshipcommons:7PVjYm8ziYV",
+      "title": "Da Igreja o Fundamento",
+      "artist": "Samuel J. Stone",
+      "language": "Portuguese",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/tree/main/songs/pt/da-igreja-o-fundamento-7PVjYm8ziYV",
+      "license_reported": "PD",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1866",
+          "source": "cyber-hymnal"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "cyber-hymnal"
+        },
+        "arrangement": null,
+        "recording": null,
+        "artwork": null
+      },
+      "inline_chord_count": 0,
+      "status": "review_required",
+      "reason": "Arranjo não identificado; verificar tradução e direitos."
+    },
+    {
+      "id": "worshipcommons:SRNw_mughZz",
+      "title": "Há Um Lar Mui Feliz",
+      "artist": "Sanford F. Bennett",
+      "language": "Portuguese",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/tree/main/songs/pt/h%C3%A1-um-lar-mui-feliz-SRNw_mughZz",
+      "license_reported": "PD",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1868",
+          "source": "cyber-hymnal"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "cyber-hymnal"
+        },
+        "arrangement": null,
+        "recording": null,
+        "artwork": {
+          "license": "PD",
+          "basis": "worshipcommons",
+          "note": "Generated cover kept as the package's approved image; not regenerated"
+        }
+      },
+      "inline_chord_count": 0,
+      "status": "review_required",
+      "reason": "Arranjo não identificado; verificar tradução e direitos."
+    },
+    {
+      "id": "worshipcommons:xhfuYb7x-bV",
+      "title": "Ó Criaturas do Senhor",
+      "artist": "Săo Francisco",
+      "language": "Portuguese",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/tree/main/songs/pt/%C3%B3-criaturas-do-senhor-xhfuYb7x-bV",
+      "license_reported": "PD",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1919",
+          "source": "cyber-hymnal"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "cyber-hymnal"
+        },
+        "arrangement": null,
+        "recording": null,
+        "artwork": null
+      },
+      "inline_chord_count": 0,
+      "status": "review_required",
+      "reason": "Arranjo não identificado; verificar tradução e direitos."
+    },
+    {
+      "id": "worshipcommons:2yrun8jtpBS",
+      "title": "Que Toda Honra e Glória",
+      "artist": "Theodulph de Orleans",
+      "language": "Portuguese",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/tree/main/songs/pt/que-toda-honra-e-gl%C3%B3ria-2yrun8jtpBS",
+      "license_reported": "PD",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1851",
+          "source": "cyber-hymnal"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "cyber-hymnal"
+        },
+        "arrangement": null,
+        "recording": null,
+        "artwork": null
+      },
+      "inline_chord_count": 0,
+      "status": "review_required",
+      "reason": "Arranjo não identificado; verificar tradução e direitos."
+    },
+    {
+      "id": "worshipcommons:PFUXiycrpOG",
+      "title": "Lá Nos Cumes",
+      "artist": "Thomas Kelly",
+      "language": "Portuguese",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/tree/main/songs/pt/l%C3%A1-nos-cumes-PFUXiycrpOG",
+      "license_reported": "PD",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1806",
+          "source": "cyber-hymnal"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "cyber-hymnal"
+        },
+        "arrangement": null,
+        "recording": null,
+        "artwork": {
+          "license": "PD",
+          "basis": "worshipcommons",
+          "note": "Generated cover kept as the package's approved image; not regenerated"
+        }
+      },
+      "inline_chord_count": 0,
+      "status": "review_required",
+      "reason": "Arranjo não identificado; verificar tradução e direitos."
+    },
+    {
+      "id": "worshipcommons:uim6cLsIEfZ",
+      "title": "Tú És Fiel, Senhor",
+      "artist": "Thomas O. Chisholm",
+      "language": "Portuguese",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/tree/main/songs/pt/t%C3%BA-%C3%A9s-fiel-senhor-uim6cLsIEfZ",
+      "license_reported": "PD",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1923",
+          "source": "cyber-hymnal"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "cyber-hymnal"
+        },
+        "arrangement": null,
+        "recording": null,
+        "artwork": null
+      },
+      "inline_chord_count": 46,
+      "status": "review_required",
+      "reason": "Arranjo não identificado; verificar tradução e direitos."
+    },
+    {
+      "id": "worshipcommons:4u2DbAyuz0w",
+      "title": "Vinde, Ó Santos",
+      "artist": "William Clayton",
+      "language": "Portuguese",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/tree/main/songs/pt/vinde-%C3%B3-santos-4u2DbAyuz0w",
+      "license_reported": "PD",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1846",
+          "source": "cyber-hymnal"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "cyber-hymnal"
+        },
+        "arrangement": null,
+        "recording": null,
+        "artwork": {
+          "license": "PD",
+          "basis": "worshipcommons",
+          "note": "Generated cover kept as the package's approved image; not regenerated"
+        }
+      },
+      "inline_chord_count": 0,
+      "status": "review_required",
+      "reason": "Arranjo não identificado; verificar tradução e direitos."
+    },
+    {
+      "id": "worshipcommons:d1-cUsMtaZj",
+      "title": "Louvor Ao Senhor",
+      "artist": "William E. Entzminger",
+      "language": "Portuguese",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/tree/main/songs/pt/louvor-ao-senhor-d1-cUsMtaZj",
+      "license_reported": "PD",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1859",
+          "source": "cyber-hymnal"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "cyber-hymnal"
+        },
+        "arrangement": null,
+        "recording": null,
+        "artwork": {
+          "license": "PD",
+          "basis": "worshipcommons",
+          "note": "Generated cover kept as the package's approved image; not regenerated"
+        }
+      },
+      "inline_chord_count": 0,
+      "status": "review_required",
+      "reason": "Arranjo não identificado; verificar tradução e direitos."
+    },
+    {
+      "id": "worshipcommons:TJQ_pSlMhfF",
+      "title": "Jeová, Sê Nosso Guia",
+      "artist": "William Williams",
+      "language": "Portuguese",
+      "source_url": "https://github.com/ChurchApps/WorshipCommonsContent/tree/main/songs/pt/jeov%C3%A1-s%C3%AA-nosso-guia-TJQ_pSlMhfF",
+      "license_reported": "PD",
+      "rights": {
+        "text": {
+          "license": "PD",
+          "basis": "published 1745",
+          "source": "cyber-hymnal"
+        },
+        "tune": {
+          "license": "PD",
+          "basis": "cyber-hymnal"
+        },
+        "arrangement": null,
+        "recording": null,
+        "artwork": null
+      },
+      "inline_chord_count": 0,
+      "status": "review_required",
+      "reason": "Arranjo não identificado; verificar tradução e direitos."
+    }
+  ]
+}

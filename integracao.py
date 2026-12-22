@@ -118,3 +118,38 @@ def external_lookup(query, artist="", fetcher=None):
                 rows.append(r)
                 if len(rows)>=100: return rows
     return rows
+
+def chordpro_items(d):
+    """Split a user's authorized multi-song ChordPro file by title directives."""
+    text=required(d,"chordpro",1_500_000)
+    hits=list(re.finditer(r"(?im)^\s*\{(?:title|t)\s*:\s*([^}\r\n]+)\}\s*$",text))
+    if not hits or len(hits)>100:
+        raise ValueError("ChordPro deve ter de 1 a 100 títulos explícitos")
+    if text[:hits[0].start()].strip():
+        raise ValueError("Conteúdo antes do primeiro título; revise o arquivo")
+    items=[]
+    for i,hit in enumerate(hits):
+        block=text[hit.start():hits[i+1].start() if i+1<len(hits) else len(text)].strip()
+        artist=re.search(r"(?im)^\s*\{(?:artist|a)\s*:\s*([^}\r\n]+)\}\s*$",block)
+        items.append(dict(kind="authorized_chord",title=hit.group(1).strip(),
+            artist=artist.group(1).strip() if artist else d.get("artist"),source_id=d.get("source_id","local"),
+            content_type="chordpro",full_chord=block,content_license=d.get("content_license"),
+            permission_confirmed=d.get("permission_confirmed"),permission_evidence=d.get("permission_evidence")))
+    return items
+
+def batch_import(db,d,from_chordpro=False):
+    """Validate the entire batch before committing; preview is the default."""
+    if not isinstance(d,dict): raise ValueError("Envie um objeto JSON")
+    items=chordpro_items(d) if from_chordpro else d.get("items")
+    if not isinstance(items,list) or not 1<=len(items)<=100: raise ValueError("Envie 1 a 100 itens")
+    unique={}
+    for i,item in enumerate(items,1):
+        try: r=import_record(db,item)
+        except (ValueError,TypeError,KeyError) as e: raise ValueError(f"Item {i}: {e}") from e
+        unique[r["id"]]=r
+    rows=list(unique.values())
+    preview=[{"id":r["id"],"title":r["title"],"artist":r["artist"],"already_exists":db.get(r["id"]) is not None,"availability":r["availability"]} for r in rows]
+    result={"saved":False,"received":len(items),"unique":len(rows),"duplicates_in_batch":len(items)-len(rows),"preview":preview}
+    if d.get("commit") is True:
+        result.update(db.add(rows),saved=True)
+    return result

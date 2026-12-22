@@ -28,3 +28,10 @@ O servidor é apenas local; não há hospedagem da API remota, autenticação ne
 - [Cliente JavaScript](api/cliente.mjs): consulta local por título, artista ou número de hino; sem dependências.
 
 O índice e os arquivos JSON podem ser consultados diretamente por aplicativos web ou móveis. Trata-se de uma interface de leitura, não de uma API hospedada para gravação. As cifras particulares devem ser armazenadas em serviço autenticado separado.
+
+## V0.5.1 — melhorias de importação
+- 15 referências com novo link individual observado em busca pública, sem copiar cifras.
+- Nova fonte licenciada SongSelect (CCLI), sem integração automática.
+- [Fila de revisão](api/pendencias.json) para candidatos a conteúdo integral.
+- Rotas locais POST /api/import-batch e POST /api/import-chordpro: até 100 itens, prévia padrão, validação antes da gravação e deduplicação.
+- [Atualizações](api/atualizacoes.json).

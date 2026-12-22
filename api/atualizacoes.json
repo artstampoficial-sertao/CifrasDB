@@ -1,0 +1,87 @@
+{
+  "revision": "0.5.1",
+  "date": "2026-12-22",
+  "direct_links_added": 15,
+  "new_sources": [
+    "SongSelect (CCLI)"
+  ],
+  "record_count": 5706,
+  "full_chord_count": 0,
+  "updates": [
+    {
+      "artist": "Gabriela Rocha",
+      "title": "Lugar Secreto",
+      "source_url": "https://cifrasgospelonline.com.br/cifra/lugar-secreto-gabriela-rocha"
+    },
+    {
+      "artist": "Gabriela Rocha",
+      "title": "Me Atraiu",
+      "source_url": "https://cifrasgospelonline.com.br/cifra/me-atraiu-gabriela-rocha"
+    },
+    {
+      "artist": "Gabriela Rocha",
+      "title": "Eu Navegarei",
+      "source_url": "https://cifrasgospelonline.com.br/cifra/eu-navegarei-gabriela-rocha"
+    },
+    {
+      "artist": "Gabriela Rocha",
+      "title": "Atos 2",
+      "source_url": "https://cifrasgospelonline.com.br/cifra/atos-2-gabriela-rocha"
+    },
+    {
+      "artist": "Voz da Verdade",
+      "title": "O Escudo",
+      "source_url": "https://cifrasgospelonline.com.br/cifra/o-escudo-voz-da-verdade"
+    },
+    {
+      "artist": "Voz da Verdade",
+      "title": "Além do Rio Azul",
+      "source_url": "https://cifrasgospelonline.com.br/cifra/alem-do-rio-azul-voz-da-verdade"
+    },
+    {
+      "artist": "MORADA",
+      "title": "É Tudo Sobre Você",
+      "source_url": "https://cifrasgospelonline.com.br/cifra/e-tudo-sobre-voce-ministerio-morada"
+    },
+    {
+      "artist": "MORADA",
+      "title": "Uma Coisa",
+      "source_url": "https://cifrasgospelonline.com.br/cifra/uma-coisa-ministerio-morada"
+    },
+    {
+      "artist": "Isaías Saad",
+      "title": "Ousado Amor",
+      "source_url": "https://cifrasgospelonline.com.br/cifra/ousado-amor-isaias-saad"
+    },
+    {
+      "artist": "Isaías Saad",
+      "title": "Bondade de Deus",
+      "source_url": "https://cifrasgospelonline.com.br/cifra/bondade-de-deus-isaias-saad"
+    },
+    {
+      "artist": "Fernandinho",
+      "title": "1000 Graus",
+      "source_url": "https://cifrasgospelonline.com.br/cifra/1000-graus--fernandinho"
+    },
+    {
+      "artist": "Aline Barros",
+      "title": "Consagração",
+      "source_url": "https://cifrasgospelonline.com.br/cifra/consagracao-aline-barros"
+    },
+    {
+      "artist": "Corinhos Evangélicos",
+      "title": "A Alegria Está No Coração",
+      "source_url": "https://cifrasgospelonline.com.br/cifra/a-alegria-esta-no-coracao-corinhos-evangelicos"
+    },
+    {
+      "artist": "Corinhos Evangélicos",
+      "title": "Move As Águas",
+      "source_url": "https://cifrasgospelonline.com.br/cifra/move-as-guas-corinhos-evangelicos"
+    },
+    {
+      "artist": "Gabriel Guedes",
+      "title": "Me Leva Pra Casa",
+      "source_url": "https://cifrasgospelonline.com.br/cifra/me-leva-pra-casa-gabriel-guedes"
+    }
+  ]
+}
