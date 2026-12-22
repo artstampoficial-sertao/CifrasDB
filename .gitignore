@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Private CifrasDB data (never commit)
+*.sqlite3
+*.sqlite3-*
+*.db
+private/
+imports/
+exports/
+*.cho
+*.chopro
+*.chordpro
